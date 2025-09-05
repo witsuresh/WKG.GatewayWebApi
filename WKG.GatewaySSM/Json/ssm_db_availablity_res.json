@@ -1,0 +1,956 @@
+{
+  "OnwardCoach": [
+    {
+      "Srl": 0,
+      "DprtDttm": "18-Mar-2025 18:00",
+      "ArvlDttm": "18-Mar-2025 21:41",
+      "Durtn": {
+        "Hrs": "3",
+        "Mnts": "41"
+      },
+      "DprtCtyArea": "Birmingham",
+      "DprtLoc": "Birmingham Coach Station",
+      "ArvlCtyArea": "Bath",
+      "ArvlLoc": "Bath Bus Station",
+      "CarrierId": "NEXP",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 0,
+          "CarrierId": "NEXP",
+          "CarrierTyp": "BUS",
+          "DprtDttm": "18-Mar-2025 18:00",
+          "ArvlDttm": "18-Mar-2025 20:05",
+          "Durtn": {
+            "Hrs": "2",
+            "Mnts": "5"
+          },
+          "DprtLoc": "Birmingham Coach Station",
+          "ArvlLoc": "Bristol Bus Station",
+          "DprtStnCd": "GBBHXCSA",
+          "ArvlStnCd": "GBBRSCSA",
+          "Ftrs": [],
+          "WtTm": {
+            "Hrs": "0",
+            "Mnts": "40"
+          }
+        },
+        {
+          "SgmntSrl": 1,
+          "CarrierId": "NEXP",
+          "CarrierTyp": "BUS",
+          "DprtDttm": "18-Mar-2025 20:45",
+          "ArvlDttm": "18-Mar-2025 21:41",
+          "Durtn": {
+            "Hrs": "0",
+            "Mnts": "56"
+          },
+          "DprtLoc": "Bristol Bus Station",
+          "ArvlLoc": "Bath Bus Station",
+          "DprtStnCd": "GBBRSCSA",
+          "ArvlStnCd": "GBQQXSPA",
+          "Ftrs": [],
+          "WtTm": null
+        }
+      ],
+      "Amndbl": true,
+      "RcmndTrp": true,
+      "ArvsFrst": 0,
+      "DprtsFrst": 0,
+      "Chpst": 2,
+      "TcktsLft": 15,
+      "TtlPrc": "20.60",
+      "Ftrs": [
+        {
+          "Id": "NEXP-AAFR",
+          "Cd": "AAFR",
+          "Nam": "Accessible area for wheelchairs",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-ACON",
+          "Cd": "ACON",
+          "Nam": "Air Conditioning",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-BLUG",
+          "Cd": "BLUG",
+          "Nam": "Bulky Luggage",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-ELUF",
+          "Cd": "ELUF",
+          "Nam": "Extra luggage for fee",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-TOIL",
+          "Cd": "TOIL",
+          "Nam": "Toilet",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-UCHA",
+          "Cd": "UCHA",
+          "Nam": "USB charger",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-WIFI",
+          "Cd": "WIFI",
+          "Nam": "Wifi",
+          "Desc": ""
+        }
+      ],
+      "FrClses": [
+        {
+          "Id": "NEXP-FARE-1",
+          "Cd": "FARE-1",
+          "Nam": "Standard Fare",
+          "Price": "20.60",
+          "Ftrs": [
+            {
+              "Id": "NEXP-AAFR",
+              "Cd": "AAFR",
+              "Nam": "Accessible area for wheelchairs",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ACON",
+              "Cd": "ACON",
+              "Nam": "Air Conditioning",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-BLUG",
+              "Cd": "BLUG",
+              "Nam": "Bulky Luggage",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ELUF",
+              "Cd": "ELUF",
+              "Nam": "Extra luggage for fee",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-TOIL",
+              "Cd": "TOIL",
+              "Nam": "Toilet",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-UCHA",
+              "Cd": "UCHA",
+              "Nam": "USB charger",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-WIFI",
+              "Cd": "WIFI",
+              "Nam": "Wifi",
+              "Desc": ""
+            }
+          ],
+          "FrClsFtrs": [
+            {
+              "Id": "NEXP-AMEN",
+              "Cd": "AMEN",
+              "Nam": "Amendable",
+              "Desc": "The ticket is amendable, passengers can modify departure date and time of the journey. Please proceed via the link https://coach.nationalexpress.com/nxbooking/mmb2ManageMyBooking. A £5 amendment fee is applicable."
+            },
+            {
+              "Id": "NEXP-NREF",
+              "Cd": "NREF",
+              "Nam": "Non-refundable",
+              "Desc": "Non refundable."
+            }
+          ]
+        },
+        {
+          "Id": "NEXP-FARE-3",
+          "Cd": "FARE-3",
+          "Nam": "Fully Flexible",
+          "Price": "32.10",
+          "Ftrs": [
+            {
+              "Id": "NEXP-AAFR",
+              "Cd": "AAFR",
+              "Nam": "Accessible area for wheelchairs",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ACON",
+              "Cd": "ACON",
+              "Nam": "Air Conditioning",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-BLUG",
+              "Cd": "BLUG",
+              "Nam": "Bulky Luggage",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ELUF",
+              "Cd": "ELUF",
+              "Nam": "Extra luggage for fee",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-TOIL",
+              "Cd": "TOIL",
+              "Nam": "Toilet",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-UCHA",
+              "Cd": "UCHA",
+              "Nam": "USB charger",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-WIFI",
+              "Cd": "WIFI",
+              "Nam": "Wifi",
+              "Desc": ""
+            }
+          ],
+          "FrClsFtrs": [
+            {
+              "Id": "NEXP-AMEN",
+              "Cd": "AMEN",
+              "Nam": "Amendable",
+              "Desc": "The ticket is amendable, passengers can modify departure date and time of the journey. Please proceed via the link https://coach.nationalexpress.com/nxbooking/mmb2ManageMyBooking. A £5 amendment fee is applicable."
+            },
+            {
+              "Id": "NEXP-REFU",
+              "Cd": "REFU",
+              "Nam": "Fully refundable",
+              "Desc": "The ticket, excluding the booking fee, is refundable and can be cancelled up to 24 hours before departure."
+            }
+          ]
+        }
+      ],
+      "DfltPaxCd": "PNOS",
+      "DprtStnCd": "GBBHXCSA",
+      "ArvlStnCd": "GBQQXSPA"
+    },
+    {
+      "Srl": 1,
+      "DprtDttm": "18-Mar-2025 19:00",
+      "ArvlDttm": "18-Mar-2025 22:40",
+      "Durtn": {
+        "Hrs": "3",
+        "Mnts": "40"
+      },
+      "DprtCtyArea": "Birmingham",
+      "DprtLoc": "Birmingham Coach Station",
+      "ArvlCtyArea": "Bath",
+      "ArvlLoc": "Bath Bus Station",
+      "CarrierId": "NEXP",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 0,
+          "CarrierId": "NEXP",
+          "CarrierTyp": "BUS",
+          "DprtDttm": "18-Mar-2025 19:00",
+          "ArvlDttm": "18-Mar-2025 21:15",
+          "Durtn": {
+            "Hrs": "2",
+            "Mnts": "15"
+          },
+          "DprtLoc": "Birmingham Coach Station",
+          "ArvlLoc": "Bristol Bus Station",
+          "DprtStnCd": "GBBHXCSA",
+          "ArvlStnCd": "GBBRSCSA",
+          "Ftrs": [],
+          "WtTm": {
+            "Hrs": "0",
+            "Mnts": "30"
+          }
+        },
+        {
+          "SgmntSrl": 1,
+          "CarrierId": "NEXP",
+          "CarrierTyp": "BUS",
+          "DprtDttm": "18-Mar-2025 21:45",
+          "ArvlDttm": "18-Mar-2025 22:40",
+          "Durtn": {
+            "Hrs": "0",
+            "Mnts": "55"
+          },
+          "DprtLoc": "Bristol Bus Station",
+          "ArvlLoc": "Bath Bus Station",
+          "DprtStnCd": "GBBRSCSA",
+          "ArvlStnCd": "GBQQXSPA",
+          "Ftrs": [],
+          "WtTm": null
+        }
+      ],
+      "Amndbl": true,
+      "RcmndTrp": false,
+      "ArvsFrst": 1,
+      "DprtsFrst": 1,
+      "Chpst": 0,
+      "TcktsLft": 10,
+      "TtlPrc": "18.00",
+      "Ftrs": [
+        {
+          "Id": "NEXP-AAFR",
+          "Cd": "AAFR",
+          "Nam": "Accessible area for wheelchairs",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-ACON",
+          "Cd": "ACON",
+          "Nam": "Air Conditioning",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-BLUG",
+          "Cd": "BLUG",
+          "Nam": "Bulky Luggage",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-ELUF",
+          "Cd": "ELUF",
+          "Nam": "Extra luggage for fee",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-TOIL",
+          "Cd": "TOIL",
+          "Nam": "Toilet",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-UCHA",
+          "Cd": "UCHA",
+          "Nam": "USB charger",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-WIFI",
+          "Cd": "WIFI",
+          "Nam": "Wifi",
+          "Desc": ""
+        }
+      ],
+      "FrClses": [
+        {
+          "Id": "NEXP-FARE-1",
+          "Cd": "FARE-1",
+          "Nam": "Standard Fare",
+          "Price": "18.00",
+          "Ftrs": [
+            {
+              "Id": "NEXP-AAFR",
+              "Cd": "AAFR",
+              "Nam": "Accessible area for wheelchairs",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ACON",
+              "Cd": "ACON",
+              "Nam": "Air Conditioning",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-BLUG",
+              "Cd": "BLUG",
+              "Nam": "Bulky Luggage",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ELUF",
+              "Cd": "ELUF",
+              "Nam": "Extra luggage for fee",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-TOIL",
+              "Cd": "TOIL",
+              "Nam": "Toilet",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-UCHA",
+              "Cd": "UCHA",
+              "Nam": "USB charger",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-WIFI",
+              "Cd": "WIFI",
+              "Nam": "Wifi",
+              "Desc": ""
+            }
+          ],
+          "FrClsFtrs": [
+            {
+              "Id": "NEXP-AMEN",
+              "Cd": "AMEN",
+              "Nam": "Amendable",
+              "Desc": "The ticket is amendable, passengers can modify departure date and time of the journey. Please proceed via the link https://coach.nationalexpress.com/nxbooking/mmb2ManageMyBooking. A £5 amendment fee is applicable."
+            },
+            {
+              "Id": "NEXP-NREF",
+              "Cd": "NREF",
+              "Nam": "Non-refundable",
+              "Desc": "Non refundable."
+            }
+          ]
+        },
+        {
+          "Id": "NEXP-FARE-3",
+          "Cd": "FARE-3",
+          "Nam": "Fully Flexible",
+          "Price": "31.00",
+          "Ftrs": [
+            {
+              "Id": "NEXP-AAFR",
+              "Cd": "AAFR",
+              "Nam": "Accessible area for wheelchairs",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ACON",
+              "Cd": "ACON",
+              "Nam": "Air Conditioning",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-BLUG",
+              "Cd": "BLUG",
+              "Nam": "Bulky Luggage",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ELUF",
+              "Cd": "ELUF",
+              "Nam": "Extra luggage for fee",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-TOIL",
+              "Cd": "TOIL",
+              "Nam": "Toilet",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-UCHA",
+              "Cd": "UCHA",
+              "Nam": "USB charger",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-WIFI",
+              "Cd": "WIFI",
+              "Nam": "Wifi",
+              "Desc": ""
+            }
+          ],
+          "FrClsFtrs": [
+            {
+              "Id": "NEXP-AMEN",
+              "Cd": "AMEN",
+              "Nam": "Amendable",
+              "Desc": "The ticket is amendable, passengers can modify departure date and time of the journey. Please proceed via the link https://coach.nationalexpress.com/nxbooking/mmb2ManageMyBooking. A £5 amendment fee is applicable."
+            },
+            {
+              "Id": "NEXP-REFU",
+              "Cd": "REFU",
+              "Nam": "Fully refundable",
+              "Desc": "The ticket, excluding the booking fee, is refundable and can be cancelled up to 24 hours before departure."
+            }
+          ]
+        }
+      ],
+      "DfltPaxCd": "PNOS",
+      "DprtStnCd": "GBBHXCSA",
+      "ArvlStnCd": "GBQQXSPA"
+    },
+    {
+      "Srl": 2,
+      "DprtDttm": "18-Mar-2025 20:00",
+      "ArvlDttm": "18-Mar-2025 23:33",
+      "Durtn": {
+        "Hrs": "3",
+        "Mnts": "33"
+      },
+      "DprtCtyArea": "Birmingham",
+      "DprtLoc": "Birmingham Coach Station",
+      "ArvlCtyArea": "Bath",
+      "ArvlLoc": "Bath Bus Station",
+      "CarrierId": "NEXP",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 0,
+          "CarrierId": "NEXP",
+          "CarrierTyp": "BUS",
+          "DprtDttm": "18-Mar-2025 20:00",
+          "ArvlDttm": "18-Mar-2025 22:05",
+          "Durtn": {
+            "Hrs": "2",
+            "Mnts": "5"
+          },
+          "DprtLoc": "Birmingham Coach Station",
+          "ArvlLoc": "Bristol Bus Station",
+          "DprtStnCd": "GBBHXCSA",
+          "ArvlStnCd": "GBBRSCSA",
+          "Ftrs": [],
+          "WtTm": {
+            "Hrs": "0",
+            "Mnts": "35"
+          }
+        },
+        {
+          "SgmntSrl": 1,
+          "CarrierId": "NEXP",
+          "CarrierTyp": "BUS",
+          "DprtDttm": "18-Mar-2025 22:40",
+          "ArvlDttm": "18-Mar-2025 23:33",
+          "Durtn": {
+            "Hrs": "0",
+            "Mnts": "53"
+          },
+          "DprtLoc": "Bristol Bus Station",
+          "ArvlLoc": "Bath Bus Station",
+          "DprtStnCd": "GBBRSCSA",
+          "ArvlStnCd": "GBQQXSPA",
+          "Ftrs": [],
+          "WtTm": null
+        }
+      ],
+      "Amndbl": true,
+      "RcmndTrp": false,
+      "ArvsFrst": 2,
+      "DprtsFrst": 2,
+      "Chpst": 1,
+      "TcktsLft": 15,
+      "TtlPrc": "18.00",
+      "Ftrs": [
+        {
+          "Id": "NEXP-AAFR",
+          "Cd": "AAFR",
+          "Nam": "Accessible area for wheelchairs",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-ACON",
+          "Cd": "ACON",
+          "Nam": "Air Conditioning",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-BLUG",
+          "Cd": "BLUG",
+          "Nam": "Bulky Luggage",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-ELUF",
+          "Cd": "ELUF",
+          "Nam": "Extra luggage for fee",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-TOIL",
+          "Cd": "TOIL",
+          "Nam": "Toilet",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-UCHA",
+          "Cd": "UCHA",
+          "Nam": "USB charger",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-WIFI",
+          "Cd": "WIFI",
+          "Nam": "Wifi",
+          "Desc": ""
+        }
+      ],
+      "FrClses": [
+        {
+          "Id": "NEXP-FARE-1",
+          "Cd": "FARE-1",
+          "Nam": "Standard Fare",
+          "Price": "18.00",
+          "Ftrs": [
+            {
+              "Id": "NEXP-AAFR",
+              "Cd": "AAFR",
+              "Nam": "Accessible area for wheelchairs",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ACON",
+              "Cd": "ACON",
+              "Nam": "Air Conditioning",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-BLUG",
+              "Cd": "BLUG",
+              "Nam": "Bulky Luggage",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ELUF",
+              "Cd": "ELUF",
+              "Nam": "Extra luggage for fee",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-TOIL",
+              "Cd": "TOIL",
+              "Nam": "Toilet",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-UCHA",
+              "Cd": "UCHA",
+              "Nam": "USB charger",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-WIFI",
+              "Cd": "WIFI",
+              "Nam": "Wifi",
+              "Desc": ""
+            }
+          ],
+          "FrClsFtrs": [
+            {
+              "Id": "NEXP-AMEN",
+              "Cd": "AMEN",
+              "Nam": "Amendable",
+              "Desc": "The ticket is amendable, passengers can modify departure date and time of the journey. Please proceed via the link https://coach.nationalexpress.com/nxbooking/mmb2ManageMyBooking. A £5 amendment fee is applicable."
+            },
+            {
+              "Id": "NEXP-NREF",
+              "Cd": "NREF",
+              "Nam": "Non-refundable",
+              "Desc": "Non refundable."
+            }
+          ]
+        },
+        {
+          "Id": "NEXP-FARE-3",
+          "Cd": "FARE-3",
+          "Nam": "Fully Flexible",
+          "Price": "31.00",
+          "Ftrs": [
+            {
+              "Id": "NEXP-AAFR",
+              "Cd": "AAFR",
+              "Nam": "Accessible area for wheelchairs",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ACON",
+              "Cd": "ACON",
+              "Nam": "Air Conditioning",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-BLUG",
+              "Cd": "BLUG",
+              "Nam": "Bulky Luggage",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ELUF",
+              "Cd": "ELUF",
+              "Nam": "Extra luggage for fee",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-TOIL",
+              "Cd": "TOIL",
+              "Nam": "Toilet",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-UCHA",
+              "Cd": "UCHA",
+              "Nam": "USB charger",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-WIFI",
+              "Cd": "WIFI",
+              "Nam": "Wifi",
+              "Desc": ""
+            }
+          ],
+          "FrClsFtrs": [
+            {
+              "Id": "NEXP-AMEN",
+              "Cd": "AMEN",
+              "Nam": "Amendable",
+              "Desc": "The ticket is amendable, passengers can modify departure date and time of the journey. Please proceed via the link https://coach.nationalexpress.com/nxbooking/mmb2ManageMyBooking. A £5 amendment fee is applicable."
+            },
+            {
+              "Id": "NEXP-REFU",
+              "Cd": "REFU",
+              "Nam": "Fully refundable",
+              "Desc": "The ticket, excluding the booking fee, is refundable and can be cancelled up to 24 hours before departure."
+            }
+          ]
+        }
+      ],
+      "DfltPaxCd": "PNOS",
+      "DprtStnCd": "GBBHXCSA",
+      "ArvlStnCd": "GBQQXSPA"
+    },
+    {
+      "Srl": 3,
+      "DprtDttm": "18-Mar-2025 21:00",
+      "ArvlDttm": "19-Mar-2025 00:34",
+      "Durtn": {
+        "Hrs": "3",
+        "Mnts": "34"
+      },
+      "DprtCtyArea": "Birmingham",
+      "DprtLoc": "Birmingham Coach Station",
+      "ArvlCtyArea": "Bath",
+      "ArvlLoc": "Bath Bus Station",
+      "CarrierId": "NEXP",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 0,
+          "CarrierId": "NEXP",
+          "CarrierTyp": "BUS",
+          "DprtDttm": "18-Mar-2025 21:00",
+          "ArvlDttm": "18-Mar-2025 23:00",
+          "Durtn": {
+            "Hrs": "2",
+            "Mnts": "0"
+          },
+          "DprtLoc": "Birmingham Coach Station",
+          "ArvlLoc": "Bristol Bus Station",
+          "DprtStnCd": "GBBHXCSA",
+          "ArvlStnCd": "GBBRSCSA",
+          "Ftrs": [],
+          "WtTm": {
+            "Hrs": "0",
+            "Mnts": "40"
+          }
+        },
+        {
+          "SgmntSrl": 1,
+          "CarrierId": "NEXP",
+          "CarrierTyp": "BUS",
+          "DprtDttm": "18-Mar-2025 23:40",
+          "ArvlDttm": "19-Mar-2025 00:34",
+          "Durtn": {
+            "Hrs": "0",
+            "Mnts": "54"
+          },
+          "DprtLoc": "Bristol Bus Station",
+          "ArvlLoc": "Bath Bus Station",
+          "DprtStnCd": "GBBRSCSA",
+          "ArvlStnCd": "GBQQXSPA",
+          "Ftrs": [],
+          "WtTm": null
+        }
+      ],
+      "Amndbl": true,
+      "RcmndTrp": false,
+      "ArvsFrst": 3,
+      "DprtsFrst": 3,
+      "Chpst": 3,
+      "TcktsLft": 15,
+      "TtlPrc": "20.60",
+      "Ftrs": [
+        {
+          "Id": "NEXP-AAFR",
+          "Cd": "AAFR",
+          "Nam": "Accessible area for wheelchairs",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-ACON",
+          "Cd": "ACON",
+          "Nam": "Air Conditioning",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-BLUG",
+          "Cd": "BLUG",
+          "Nam": "Bulky Luggage",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-ELUF",
+          "Cd": "ELUF",
+          "Nam": "Extra luggage for fee",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-TOIL",
+          "Cd": "TOIL",
+          "Nam": "Toilet",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-UCHA",
+          "Cd": "UCHA",
+          "Nam": "USB charger",
+          "Desc": ""
+        },
+        {
+          "Id": "NEXP-WIFI",
+          "Cd": "WIFI",
+          "Nam": "Wifi",
+          "Desc": ""
+        }
+      ],
+      "FrClses": [
+        {
+          "Id": "NEXP-FARE-1",
+          "Cd": "FARE-1",
+          "Nam": "Standard Fare",
+          "Price": "20.60",
+          "Ftrs": [
+            {
+              "Id": "NEXP-AAFR",
+              "Cd": "AAFR",
+              "Nam": "Accessible area for wheelchairs",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ACON",
+              "Cd": "ACON",
+              "Nam": "Air Conditioning",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-BLUG",
+              "Cd": "BLUG",
+              "Nam": "Bulky Luggage",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ELUF",
+              "Cd": "ELUF",
+              "Nam": "Extra luggage for fee",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-TOIL",
+              "Cd": "TOIL",
+              "Nam": "Toilet",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-UCHA",
+              "Cd": "UCHA",
+              "Nam": "USB charger",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-WIFI",
+              "Cd": "WIFI",
+              "Nam": "Wifi",
+              "Desc": ""
+            }
+          ],
+          "FrClsFtrs": [
+            {
+              "Id": "NEXP-AMEN",
+              "Cd": "AMEN",
+              "Nam": "Amendable",
+              "Desc": "The ticket is amendable, passengers can modify departure date and time of the journey. Please proceed via the link https://coach.nationalexpress.com/nxbooking/mmb2ManageMyBooking. A £5 amendment fee is applicable."
+            },
+            {
+              "Id": "NEXP-NREF",
+              "Cd": "NREF",
+              "Nam": "Non-refundable",
+              "Desc": "Non refundable."
+            }
+          ]
+        },
+        {
+          "Id": "NEXP-FARE-3",
+          "Cd": "FARE-3",
+          "Nam": "Fully Flexible",
+          "Price": "32.10",
+          "Ftrs": [
+            {
+              "Id": "NEXP-AAFR",
+              "Cd": "AAFR",
+              "Nam": "Accessible area for wheelchairs",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ACON",
+              "Cd": "ACON",
+              "Nam": "Air Conditioning",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-BLUG",
+              "Cd": "BLUG",
+              "Nam": "Bulky Luggage",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-ELUF",
+              "Cd": "ELUF",
+              "Nam": "Extra luggage for fee",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-TOIL",
+              "Cd": "TOIL",
+              "Nam": "Toilet",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-UCHA",
+              "Cd": "UCHA",
+              "Nam": "USB charger",
+              "Desc": ""
+            },
+            {
+              "Id": "NEXP-WIFI",
+              "Cd": "WIFI",
+              "Nam": "Wifi",
+              "Desc": ""
+            }
+          ],
+          "FrClsFtrs": [
+            {
+              "Id": "NEXP-AMEN",
+              "Cd": "AMEN",
+              "Nam": "Amendable",
+              "Desc": "The ticket is amendable, passengers can modify departure date and time of the journey. Please proceed via the link https://coach.nationalexpress.com/nxbooking/mmb2ManageMyBooking. A £5 amendment fee is applicable."
+            },
+            {
+              "Id": "NEXP-REFU",
+              "Cd": "REFU",
+              "Nam": "Fully refundable",
+              "Desc": "The ticket, excluding the booking fee, is refundable and can be cancelled up to 24 hours before departure."
+            }
+          ]
+        }
+      ],
+      "DfltPaxCd": "PNOS",
+      "DprtStnCd": "GBBHXCSA",
+      "ArvlStnCd": "GBQQXSPA"
+    }
+  ],
+  "ReturnCoach": [],
+  "OnwardTrain": [],
+  "ReturnTrain": [],
+  "Errors": []
+}

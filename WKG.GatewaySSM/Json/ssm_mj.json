@@ -1,0 +1,57 @@
+{
+  "SuppMapId": "MJ",
+  "Transfer": [
+    {
+      "Lang": "en-GB",
+      "TransferDtls": {
+        "MaxPax": "7",
+        "MaxCheckin": "6",
+        "MaxCheckinSmall": "12",
+        "MaxXl": "3",
+        "MaxHandLuggage": "7",
+        "MajBkngFee": "0.10",
+        "ShrdVchlId": "64"
+      },
+      "Product": [
+        {
+          "JourneyTyp": "O",
+          "ProdId": "3471"
+        },
+        {
+          "JourneyTyp": "RO",
+          "ProdId": "3474"
+        },
+        {
+          "JourneyTyp": "RI",
+          "ProdId": "3475"
+        },
+        {
+          "JourneyTyp": "S",
+          "ProdId": "3700"
+        },
+        {
+          "JourneyTyp": "SO",
+          "ProdId": "3700"
+        },
+        {
+          "JourneyTyp": "SI",
+          "ProdId": "3776"
+        }
+      ],
+      "VchlDtls": [
+        {
+          "VchlId": "7",
+          "VchlDesc": "Saloon",
+          "RtrnVchl": "8",
+          "SortOrder": "1",
+          "CarEco": "1",
+          "NoOfPassenger": "3",
+          "NoOfLuggage": "2",
+          "NoOfHandLuggage": "4",
+          "CarImage": "standard.png",
+          "JourneyTime": "Average 10 minute journey time"
+        }
+      ]
+    }
+  ]
+}

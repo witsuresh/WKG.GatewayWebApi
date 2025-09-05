@@ -1,0 +1,106 @@
+{
+  "Onward": {
+    "Vacant": true,
+    "TtlPrice": "21.04",
+    "Extras": [
+      {
+        "Cd": "BICI",
+        "Nam": "Bicycle",
+        "Desc": "The transport of bicycles, surfboards or skis is subject to a surcharge.",
+        "MndtryFrAdmsn": false,
+        "IncldInPrice": false,
+        "SgmntRltn": "all",
+        "PaxRltn": 1,
+        "Rfundbl": true,
+        "Price": "16.83",
+        "Rules": [
+          {
+            "RuleId": "max_weight_in_kgs",
+            "RuleDesc": "10"
+          }
+        ]
+      },
+      {
+        "Cd": "BAG",
+        "Nam": "Bag",
+        "Desc": "Bag...",
+        "MndtryFrAdmsn": false,
+        "IncldInPrice": false,
+        "SgmntRltn": "all",
+        "PaxRltn": 1,
+        "Rfundbl": true,
+        "Price": "12.62",
+        "Rules": [
+          {
+            "RuleId": "max_weight_in_kgs",
+            "RuleDesc": "20"
+          }
+        ]
+      }
+    ]
+  },
+  "Return": null,
+  "BkngSchma": {
+    "BkngDtls": [
+      {
+        "Key": "email",
+        "KeyName": "Email",
+        "Values": null
+      },
+      {
+        "Key": "phone",
+        "KeyName": "Phone",
+        "Values": null
+      }
+    ],
+    "PsngrDtls": [
+      {
+        "Key": "first_name",
+        "KeyName": "First Name",
+        "Values": null
+      },
+      {
+        "Key": "last_name",
+        "KeyName": "Last Name",
+        "Values": null
+      },
+      {
+        "Key": "type",
+        "KeyName": "Type",
+        "Values": [
+          {
+            "Key": "PSOE",
+            "Value": "Senior",
+            "MinAge": "60",
+            "MaxAge": "99"
+          },
+          {
+            "Key": "PYPO",
+            "Value": "Youth",
+            "MinAge": "12",
+            "MaxAge": "25"
+          },
+          {
+            "Key": "PNOS",
+            "Value": "Adult",
+            "MinAge": "26",
+            "MaxAge": "59"
+          },
+          {
+            "Key": "PCIL",
+            "Value": "Child",
+            "MinAge": "4",
+            "MaxAge": "11"
+          },
+          {
+            "Key": "PINT",
+            "Value": "Infant",
+            "MinAge": "0",
+            "MaxAge": "3"
+          }
+        ]
+      }
+    ]
+  },
+  "Errors": []
+}

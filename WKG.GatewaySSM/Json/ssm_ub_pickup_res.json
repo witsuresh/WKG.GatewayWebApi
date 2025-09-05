@@ -1,0 +1,49 @@
+{
+  "Result": {
+    "MastId": "530a5f2f-9797-41a4-ae63-ee0b7e9e45c2",
+    "Subzone": [
+      {
+        "SubZoneName": "Heathrow",
+        "SubZoneId": "388c07d1-d4ed-445e-9cda-3245f0de2486",
+        "AccessPnt": [
+          {
+            "ApntId": "078fde43-9e7a-4f8e-8661-2900e262278a",
+            "ApntLabel": "Level 3, Row A (Short Stay Car Park 3)",
+            "ApntLatitude": "51.47169",
+            "ApntLongitude": "-0.456318",
+            "ApntNote": "Follow the signs for Short Stay Car Park 3, Level 3, Row A"
+
+          },
+          {
+            "ApntId": "078fde43-9e7a-4f8e-8661-2900e262278a",
+            "ApntLabel": "Level 3, Row A (Short Stay Car Park 3)",
+            "ApntLatitude": "51.47169",
+            "ApntLongitude": "-0.456318",
+            "ApntNote": "Follow the signs for Short Stay Car Park 3, Level 3, Row A"
+
+          }
+        ]
+      }
+    ],
+    "AccessPnt": [
+      {
+        "ApntId": "078fde43-9e7a-4f8e-8661-2900e262278a",
+        "ApntLabel": "Level 3, Row A (Short Stay Car Park 3)",
+        "ApntLatitude": "51.47169",
+        "ApntLongitude": "-0.456318",
+        "ApntNote": "Follow the signs for Short Stay Car Park 3, Level 3, Row A"
+
+      },
+      {
+        "ApntId": "078fde43-9e7a-4f8e-8661-2900e262278a",
+        "ApntLabel": "Level 3, Row A (Short Stay Car Park 3)",
+        "ApntLatitude": "51.47169",
+        "ApntLongitude": "-0.456318",
+        "ApntNote": "Follow the signs for Short Stay Car Park 3, Level 3, Row A"
+
+      }
+    ]
+  }
+}
+      
+

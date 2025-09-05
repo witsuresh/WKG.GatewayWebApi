@@ -1,0 +1,18 @@
+{
+  "Result": [
+    {
+      "Pickupid": "4280410e-50ea-4d16-8cbb-a0e1e719683d",
+      "type": "HOTEL",
+      "name": "Hamilton Hotel",
+      "latitude": "38.9037579",
+      "longitude": "-77.0384424"
+    },
+    {
+      "Pickupid": "4280410e-50ea-4d16-8cbb-a0e1e719683d",
+      "type": "HOTEL",
+      "name": "Hamilton Hotel",
+      "latitude": "38.9037579",
+      "longitude": "-77.0384424"
+    }
+  ]
+}

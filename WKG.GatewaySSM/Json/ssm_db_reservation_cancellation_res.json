@@ -1,0 +1,12 @@
+{
+  "Onward": {
+    "CancellationStatus": true,
+    "CancellationError": ""
+  },
+  "Return": {
+    "CancellationStatus": true,
+    "CancellationError": ""
+  },
+  "Errors": [ { "ErrorText" : ""} ]
+
+}

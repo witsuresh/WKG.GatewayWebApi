@@ -1,0 +1,16 @@
+{
+  "Poscd": "SSM",
+  "SSMId": "SSMDB",
+  "DepStncd": "CHGVAGGR",
+  "DepDttm": "18-Mar-2025 18:00",
+  "ArrStncd": "ESBCNEDA",
+  "ArrDttm": "19-Mar-2025 06:00",
+  "RtnDepDttm": null,
+  "RtnArrDttm": null,
+  "FareCd": "FARE-2",
+  "Pax": 1,
+  "CarrierId": "AOWL",
+  "DfltPaxCd": "PNOS",
+  "LangCd": "en-GB",
+  "CrncyCd": "GBP"
+}

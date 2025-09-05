@@ -1,0 +1,344 @@
+{
+  "Poscd": "SSM",
+  "SSMId": "WIT001",
+  "GstLname": "Test",
+  "GstFname": "Test",
+  "GstTitle": "",
+  "GstMobile": "1234567890",
+  "GstDialcd": "+44",
+  "GstCntrycd": "GB",
+  "GstEmail": "test@gmail.com",
+  "TotalAmt": 50,
+  "AuthRef": "demo-reference",
+  "AuthChrgAmt": 50,
+  "AuthCrncy": "GBP",
+  "Outlet": "IN",
+  "Custcd": "IN",
+  "Empcd": "13036",
+  "SaleRef": "4275509",
+  "CartDtls": [
+    {
+      "SuppMapId": "UB",
+      "WkgId": "4603",
+      "Amount": "19.91",
+      "BkngFee": "1.39",
+      "DiscntCd": "SSM5",
+      "DiscntVal": "10.00",
+      "DiscntInd": "P",
+      "TotDiscnt": "6.00",
+      "LCurrency": "CZK",
+      "ConvRate": "0.0410",
+      "Currency": "EUR",
+      "TransferDtls": {
+
+        "JourneyTyp": "U",
+        "SsId": "BHRC07Mar2024152900620A29998600",
+        "PickUpDt": "07-Mar-2024",
+        "PickUpTm": "15:45",
+        "VhclId": "42",
+        "SpclIns": "",
+        "NoOfPssngr": 1,
+        "NoOfLugg": 0,
+        "NoOfHandLugg": 0,
+        "PrvdrId": "WKL",
+        "Asap": "N",
+        "UberDtls": {
+          "ProductId": "3cb90303-3869-4701-a8fd-92efba468a94",
+          "JobPriceType": "Fare",
+          "FareId": "18531ceb-1c2f-4315-9130-f7abac4cf464",
+          "UberRateType": "SR",
+          "MastId": "",
+          "SubZoneId": "",
+          "ApntId": "",
+          "ApntLabel": "",
+          "ApntLatitude": "",
+          "ApntLongitude": "",
+          "ApntNote": "",
+          "UberPin": false
+        },
+        "Stops": [
+          {
+            "StopNo": "1",
+            "StopAddr": "Delta Hotels by Marriott Heathrow Windsor, Ditton Road, Langley, Slough, SL3 8PT",
+            "StopLat": "51.4922590000",
+            "StopLong": "-0.5467320000",
+            "StopPost": "SL3 8PT",
+            "FlightNo": ""
+
+          },
+          {
+            "StopNo": "2",
+            "StopAddr": "Heathrow Airport Terminal 4",
+            "StopLat": "51.4582700000",
+            "StopLong": "-0.4454400000",
+            "StopPost": "TW6 3XA",
+            "FlightNo": ""
+
+          }
+        ]
+      },
+      "TourDtls": {
+        "ProductId": "384",
+        "BasketId": "384",
+        "OfflnCnclPlcy": "",
+        "OfflnCnclRfnd": "",
+        "OnlnCnclPlcy": "",
+        "GuestInfo": [
+          {
+            "ExtraId": "firstname",
+            "ExtraTitle": "Email",
+            "ExtraValue": "Suresh"
+          },
+          {
+            "ExtraId": "lastname",
+            "ExtraValue": "Parthiban"
+          },
+          {
+            "ExtraId": "Phone",
+            "ExtraTitle": "Phone",
+            "ExtraValue": "+12345",
+            "Pattern": "^+d( *d){5,}$"
+          },
+          {
+            "ExtraId": "e_802119",
+            "ExtraTitle": "How did you hear about us?",
+            "ExtraValue": "6905061",
+            "ExtraName": "Google Search",
+            "Pattern": ""
+          }
+
+        ],
+        "ExtraInfo": [
+          {
+            "ExtraId": "Email",
+            "ExtraTitle": "Email",
+            "ExtraValue": "suresh.p@webstorm-it.com"
+          },
+          {
+            "ExtraId": "Phone",
+            "ExtraTitle": "Phone",
+            "ExtraValue": "+12345",
+            "Pattern": "^+d( *d){5,}$"
+          },
+          {
+            "ExtraId": "e_802119",
+            "ExtraTitle": "How did you hear about us?",
+            "ExtraValue": "6905061",
+            "ExtraName": "Google Search",
+            "Pattern": ""
+          }
+        ],
+        "PrtcpntInfo": [
+          {
+            "BasketItemId": "530a5f2f-9797-41a4-ae63-ee0b7e9e45c2",
+            "PrtcpntItemInfo": [
+              {
+                "TicketSrl": "1",
+                "TicketPrtcpntDtls": [
+                  {
+                    "PrtcpntId": "nationality",
+                    "PrtcpntTitle": "Email",
+                    "PrtcpntValue": "Indian",
+                    "PrtcpntName": "Google Search",
+                    "Pattern": ""
+                  },
+                  {
+                    "PrtcpntId": "dob",
+                    "PrtcpntValue": "2024-06-24"
+                  }
+                ]
+              },
+              {
+                "TicketSrl": "2",
+                "TicketPrtcpntDtls": [
+                  {
+                    "PrtcpntId": "nationality",
+                    "PrtcpntValue": "Indian"
+                  },
+                  {
+                    "PrtcpntId": "dob",
+                    "PrtcpntValue": "2024-06-24"
+                  }
+                ]
+              }
+
+            ]
+          }
+        ]
+      },
+      "TheatreDtls": {
+        "ProductId": "384",
+        "BasketId": "384",
+        "TicketPlanPrice": true,
+        "PerformanceId": "",
+        "OfflnCnclPlcy": "",
+        "OfflnCnclRfnd": ""
+      },
+      "TourPassDtls": {
+        "ProductId": "384",
+        "OfflnCnclPlcy": "",
+        "OfflnCnclRfnd": "",
+        "DiffDtls": [
+          {
+            "id": "ART",
+            "qty": "1",
+            "price": "10.00"
+          },
+          {
+            "id": "CRT",
+            "qty": "1",
+            "price": "5.00"
+          }
+        ]
+      },
+      "DBDtls": {
+        "RsvnId": "RCTXGSTE",
+        "LangCd": "en-GB",
+        "Crncy": "GBP"
+      },
+      "CoachDtls": {
+        "FareOfferID": "fb31ca32-f5a1-4821-95ca-98e58e3055ba",
+        "FareCode": "CFL",
+        "JrnyTyp": "S",
+        "Jdtls": {
+          "FareGrossPrice": "29.40",
+          "Discount": "0.00",
+          "FareNetPrice": "29.40"
+        },
+        "Stop": [
+          {
+            "StopSrl": 1,
+            "DprtLocCd": "57230",
+            "ArvlLocCd": "57286",
+            "DprtDttm": "31-May-2025 10:25",
+            "JrnyTyp": "O",
+            "Jdtls": {
+              "CheckinDttm": "31-May-2025 10:25",
+              "ArvlDttm": "31-May-2025 10:40",
+              "DprtBoardingPnt": ",Arrivals forecourt, Stops 11-15",
+              "ArvlBoardingPnt": ",Central Bus Station",
+              "ServiceNo": "230",
+              "CarrierName": "National Express",
+              "WtTm": {
+                "Hrs": "00",
+                "Mnts": "00"
+              }
+            }
+          },
+          {
+            "StopSrl": 1,
+            "DprtLocCd": "57286",
+            "ArvlLocCd": "57230",
+            "DprtDttm": "07-Jun-2025 10:00",
+            "JrnyTyp": "I",
+            "Jdtls": {
+              "CheckinDttm": "07-Jun-2025 10:00",
+              "ArvlDttm": "07-Jun-2025 10:10",
+              "DprtBoardingPnt": ",Central Bus Station",
+              "ArvlBoardingPnt": ",Arrivals forecourt, Stops 11-15",
+              "ServiceNo": "025",
+              "CarrierName": "National Express",
+              "WtTm": {
+                "Hrs": "00",
+                "Mnts": "00"
+              }
+            }
+          }
+        ],
+        "Diff": [
+          {
+            "JrnyTyp": "O",
+            "DiffCd": "DomesticAdults",
+            "DiffQty": "2"
+          },
+          {
+            "JrnyTyp": "O",
+            "DiffCd": "DomesticChildren",
+            "DiffQty": "2"
+          },
+          {
+            "JrnyTyp": "I",
+            "DiffCd": "DomesticAdults",
+            "DiffQty": "2"
+          },
+          {
+            "JrnyTyp": "I",
+            "DiffCd": "DomesticChildren",
+            "DiffQty": "2"
+          }
+        ],
+        "Extra": [
+          {
+            "JrnyTyp": "O",
+            "ExtraCd": "H05H019",
+            "ExtraQty": "1",
+            "ExtraAmt": "15.00",
+            "Jdtls": {
+              "Name": "Flexible Add On-Single",
+              "UnitPrice": "15.00"
+            }
+          },
+          {
+            "JrnyTyp": "O",
+            "ExtraCd": "H05H050",
+            "ExtraQty": "2",
+            "ExtraAmt": "20.00",
+            "Jdtls": {
+              "Name": "Single Journey 1 Bag",
+              "UnitPrice": "10.00"
+            }
+
+          },
+          {
+            "JrnyTyp": "I",
+            "ExtraCd": "H05H020",
+            "ExtraQty": "1",
+            "ExtraAmt": "15.00",
+            "Jdtls": {
+              "Name": "Flexible Add On-Return",
+              "UnitPrice": "15.00"
+            }
+          },
+          {
+            "JrnyTyp": "I",
+            "ExtraCd": "H05H051",
+            "ExtraQty": "2",
+            "ExtraAmt": "20.00",
+            "Jdtls": {
+              "Name": "Return Journey 1 Bag",
+              "UnitPrice": "10.00"
+            }
+
+          }
+        ]
+      }
+    }
+  ],
+  "PdqDtls": {
+    "Dcc": "",
+    "PdqInternalErrorStr": "",
+    "PdqInternalError": false,
+    "PdqResponseStatus": true,
+    "RESPONSECODE": 1,
+    "LCustomerMileage": 0,
+    "LTransactionRefNo": 227,
+    "LCashbackAmount": 0,
+    "StrCustomerRegNo": "",
+    "StrSchemeName": "mastercard",
+    "StrCustomerReceipt": "We Know London\r\nHeathrow Airport, Terminal 5 (Ground Flo\r\nHounslow TW6 2GA\r\n+44(0)8003100442\r\n\r\nMID:****56789               TID:****0584\r\n\r\n    KEEP THIS COPY FOR YOUR RECORDS    \r\n\r\n06-07-22 20:04                  00000227\r\nmastercard CONTACTLESS\r\nMC CREDIT\r\nAPP ID: A0000000041010\r\nPAN SEQ: 01\r\n**** **** **** 0036 \r\nSALE\r\nAMOUNT                           GBP1.00\r\nTOTAL                            GBP1.00\r\n\r\n      YOUR ACCOUNT WILL BE DEBITED      \r\n         WITH THE ABOVE AMOUNT         \r\n\r\n         TRANSACTION CONFIRMED         \r\n\r\nAUTH CODE:03276\r\nCONTACTLESS CP \r\n             CUSTOMER COPY             \r\n\r\n",
+    "StrPanLast4Digits": "0036",
+    "StrPanFirst6Digits": "541333",
+    "StrTerminalId_": "22000584",
+    "StrMerchantNo": "123456789",
+    "StrEmvAppicationLabel": "MC CREDIT",
+    "StrEmvAppicationId": "A0000000041010",
+    "StrCurrencyCode": "GBP",
+    "StrAuthorisationCode": "03276",
+    "CUSTOMERVERIFICATION": 0,
+    "DATAENTRYMETHOD": 4,
+    "BPrintFuelBunkerTotal": false,
+    "CARDCLASS": 0,
+    "TransactionAmount": 100,
+    "OrginalResponse": ""
+  }
+}

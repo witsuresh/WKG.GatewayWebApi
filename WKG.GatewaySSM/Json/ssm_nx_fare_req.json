@@ -1,0 +1,21 @@
+{
+  "JrnyTypNX": "S",
+  "OutbndJrnyIdNX": "NTcyMzB8NTczNzh8MjAyNTA2MDdUMTgzMDAwfENTVHwxNi4wMHwwfDE2LjAwfEFaTlgwMzB8OExOWEExfDU3MzY2",
+  "InboundJrnyIdNX": "",
+  "PsngrLocTypNX": "A",
+  "PsngrSmryNX": [
+    {
+      "DiffCd": "DomesticAdults",
+      "DiffQty": "2"
+    },
+    {
+      "DiffCd": "DomesticChildren",
+      "DiffQty": "2"
+    }
+  ],
+  "SSMId": "WKGSystems",
+  "Empcd": "13036",
+  "Outlet": "IN",
+  "CustCd": "IN",
+  "Poscd": "RPS"
+}

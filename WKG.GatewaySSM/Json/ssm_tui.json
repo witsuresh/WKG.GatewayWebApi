@@ -1,0 +1,252 @@
+{
+  "SuppMapId": "TUI",
+  "Tour": [
+    {
+      "Lang": "en-GB",
+      "TourDtls": {
+        "tckt_bkng_fee": "",
+        "Currency": [
+          {
+            "crncy_cd": "GBP",
+            "crncy_symbl": "£"
+          },
+          {
+            "crncy_cd": "USD",
+            "crncy_symbl": "$"
+          }
+        ],
+        "TourTyp": [
+          {
+            "tui_ctgry_id": "169",
+            "tui_ctgry_nam": "TUI collection"
+          },
+          {
+            "tui_ctgry_id": "185",
+            "tui_ctgry_nam": "Activities"
+          }
+        ],
+        "ActvtsTyp": [
+          {
+            "tui_ctgry_id": "169",
+            "tui_ctgry_nam": "TUI collection"
+          },
+          {
+            "tui_ctgry_id": "185",
+            "tui_ctgry_nam": "Activities"
+          }
+        ]
+      },
+      "Product": {
+        "ProdDtls": [
+          {
+            "uuid": "040d3800-d897-4775-a284-c953ddf412",
+            "title": "Shakespeare's Globe Guided Tour & A Midsummer Night’s Dream Afternoon Tea with Prosecco",
+            "booking_type": "CALENDAR-TIMESLOTS",
+            "cutoff_time": "P3D",
+            "cutoff_Days": "2",
+            "cutoff_Hours": "2",
+            "cutoff_Minutes": "2",            
+            "description": "Explore the Globe Theatre with a knowledgeable guide and enjoy a traditional afternoon tea. Book now with Musement!",
+            "CategoryTypes": "185,216",
+            "TourTyp": "1",
+            "ActvtsTyp": "0",
+            "retail_price": "63.00",
+            "currency": "USD",
+            "cover_image_url": "https://images-sandbox.musement.com/cover/0002/18/thumb_117956_cover_header.jpeg?w=540",
+
+            "about": "Step inside this faithful recreation of William Shakespeare’s iconic Globe theatre.",
+            "about_markdown": "You'll have the chance to go behind-the-scenes and see many things the camera never showed. From breathtakingly detailed sets to stunning costumes, props and animatronics, Warner Bros",
+            "included": [
+              "21 Wellington Street",
+              "21 Wellington Street"
+            ],
+            "highlights": [
+              "21 Wellington Street",
+              "21 Wellington Street"
+            ],
+            "operational_days": "Daily",
+            "voucher_access_usage": "PRINTED",
+            "duration_range": "5hrs 45min",
+            "features": [
+              {
+                "code": "istant",
+                "name": "Instant confirmation"
+              }
+            ],
+            "latitude": "51.523609",
+            "longitude": "-0.12726",
+            "prod_featrd": "0",
+            "order_box_elements": [
+              "tours-and-activities"
+            ],
+            "free_cancellation": "true"
+          },
+          {
+            "uuid": "040d3800-d897-4775-a284-c953ddf412f",
+            "title": "London Explorer Pass with downloadable guidebook",
+            "booking_type": "CALENDAR-TIMESLOTS",
+            "cutoff_time": "P3D",
+            "description": "Explore the Globe Theatre with a knowledgeable guide and enjoy a traditional afternoon tea. Book now with Musement!",
+            "CategoryTypes": "185,216",
+            "TourTyp": "1",
+            "ActvtsTyp": "0",
+            "retail_price": "83.00",
+            "currency": "USD",
+            "cover_image_url": "https://images-sandbox.musement.com/cover/0002/18/thumb_117956_cover_header.jpeg?w=540",
+
+            "about": "Step inside this faithful recreation of William Shakespeare’s iconic Globe theatre.",
+            "about_markdown": "You'll have the chance to go behind-the-scenes and see many things the camera never showed. From breathtakingly detailed sets to stunning costumes, props and animatronics, Warner Bros",
+            "included": [
+              "21 Wellington Street",
+              "21 Wellington Street"
+            ],
+            "highlights": [
+              "21 Wellington Street",
+              "21 Wellington Street"
+            ],
+            "operational_days": "Daily",
+            "voucher_access_usage": "PRINTED",
+            "duration_range": "5hrs 45min",
+            "features": [
+              {
+                "code": "istant",
+                "name": "Instant confirmation"
+              }
+            ],
+            "latitude": "51.523609",
+            "longitude": "-0.12726",
+            "prod_featrd": "1",
+            "order_box_elements": [
+              "tours-and-activities"
+            ],
+            "free_cancellation": "true"
+          },
+          {
+            "uuid": "040d3800-d897-4775-a284-c953ddf412fb",
+            "title": "Gangster London tour with actor Vas Blackwood",
+            "booking_type": "CALENDAR-TIMESLOTS",
+            "cutoff_time": "P3D",
+            "description": "Explore the Globe Theatre with a knowledgeable guide and enjoy a traditional afternoon tea. Book now with Musement!",
+            "CategoryTypes": "169,216",
+            "TourTyp": "1",
+            "ActvtsTyp": "0",
+            "retail_price": "13.00",
+            "currency": "GBP",
+            "cover_image_url": "https://images-sandbox.musement.com/cover/0002/18/thumb_117956_cover_header.jpeg?w=540",
+
+            "about": "Step inside this faithful recreation of William Shakespeare’s iconic Globe theatre.",
+            "about_markdown": "You'll have the chance to go behind-the-scenes and see many things the camera never showed. From breathtakingly detailed sets to stunning costumes, props and animatronics, Warner Bros",
+            "included": [
+              "21 Wellington Street",
+              "21 Wellington Street"
+            ],
+            "highlights": [
+              "21 Wellington Street",
+              "21 Wellington Street"
+            ],
+            "operational_days": "Daily",
+            "voucher_access_usage": "PRINTED",
+            "duration_range": "5hrs 45min",
+            "features": [
+              {
+                "code": "istant",
+                "name": "Instant confirmation"
+              }
+            ],
+            "latitude": "51.523609",
+            "longitude": "-0.12726",
+            "prod_featrd": "1",
+            "order_box_elements": [
+              "tours-and-activities"
+            ],
+            "free_cancellation": "true"
+          },
+          {
+            "uuid": "040d3800-d897-4775-a284-c953ddf412fba",
+            "title": "Warner Bros. Studio Tour London - The Making of Harry Potter tickets",
+            "booking_type": "CALENDAR-TIMESLOTS",
+            "cutoff_time": "P3D",
+            "description": "Explore the Globe Theatre with a knowledgeable guide and enjoy a traditional afternoon tea. Book now with Musement!",
+            "CategoryTypes": "169,216",
+            "TourTyp": "1",
+            "ActvtsTyp": "0",
+            "retail_price": "18.00",
+            "currency": "GBP",
+            "cover_image_url": "https://images-sandbox.musement.com/cover/0002/18/thumb_117956_cover_header.jpeg?w=540",
+
+            "about": "Step inside this faithful recreation of William Shakespeare’s iconic Globe theatre.",
+            "about_markdown": "You'll have the chance to go behind-the-scenes and see many things the camera never showed. From breathtakingly detailed sets to stunning costumes, props and animatronics, Warner Bros",
+            "included": [
+              "21 Wellington Street",
+              "21 Wellington Street"
+            ],
+            "highlights": [
+              "21 Wellington Street",
+              "21 Wellington Street"
+            ],
+            "operational_days": "Daily",
+            "voucher_access_usage": "PRINTED",
+            "duration_range": "5hrs 45min",
+            "features": [
+              {
+                "code": "istant",
+                "name": "Instant confirmation"
+              }
+            ],
+            "latitude": "51.523609",
+            "longitude": "-0.12726",
+            "prod_featrd": "0",
+            "order_box_elements": [
+              "tours-and-activities"
+            ],
+            "free_cancellation": "true"
+          },
+          {
+            "uuid": "040d3800-d897-4775-a284-c953ddf412fb",
+            "title": "Family Fishing Experience in London",
+            "booking_type": "CALENDAR-TIMESLOTS",
+            "cutoff_time": "P3D",
+            "description": "Explore the Globe Theatre with a knowledgeable guide and enjoy a traditional afternoon tea. Book now with Musement!",
+            "CategoryTypes": "214,216",
+            "TourTyp": "1",
+            "ActvtsTyp": "0",
+            "retail_price": "26.00",
+            "currency": "USD",
+            "cover_image_url": "https://images-sandbox.musement.com/cover/0002/18/thumb_117956_cover_header.jpeg?w=540",
+
+            "about": "Step inside this faithful recreation of William Shakespeare’s iconic Globe theatre.",
+            "about_markdown": "You'll have the chance to go behind-the-scenes and see many things the camera never showed. From breathtakingly detailed sets to stunning costumes, props and animatronics, Warner Bros",
+            "included": [
+              "21 Wellington Street",
+              "21 Wellington Street"
+            ],
+            "highlights": [
+              "21 Wellington Street",
+              "21 Wellington Street"
+            ],
+            "operational_days": "Daily",
+            "voucher_access_usage": "PRINTED",
+            "duration_range": "5hrs 45min",
+            "features": [
+              {
+                "code": "istant",
+                "name": "Instant confirmation"
+              }
+            ],
+            "latitude": "51.523609",
+            "longitude": "-0.12726",
+            "prod_featrd": "1",
+            "order_box_elements": [
+              "tours-and-activities"
+            ],
+            "free_cancellation": "true"
+          }
+        ]
+      }
+    },
+    {
+      "Lang": "de-DE"
+
+    }
+  ]
+}

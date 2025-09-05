@@ -1,0 +1,76 @@
+{
+  "SuppMapId": "BG",
+  "Tour": [
+    {
+      "Lang": "de-DE",
+      "Product": {
+        "tckt_bkng_fee": "",
+        "ProdDtls": {
+          "id": "MDIyMWY2NmYtYjFmOS00ODE5LTlmYjMtMGU0M2E2MTQwYjdi",
+          "title": "V2VpaG5hY2h0c3RvdXIgZHVyY2ggTG9uZG9uLCBDYW50ZXJidXJ5LCBEb3ZlciB1bmQgUm9jaGVzdGVyIG1pdCB0cmFkaXRpb25lbGxlbSBXZWlobmFjaHRzZXNzZW4=",
+          "description": "QnVjaGVuIFNpZSBlaW5lIGVpbnppZ2FydGlnZSBXZWlobmFjaHRzdG91ciBkdXJjaCBMb25kb24sIENhbnRlcmJ1cnksIERvdmVyIHVuZCBSb2NoZXN0ZXIgbWl0IHRyYWRpdGlvbmVsbGVtIE1pdHRhZ2Vzc2VuIHVuZCBlbnRkZWNrZW4gU2llIHZpZXIgaGlzdG9yaXNjaGUgU3TDpGR0ZS4=",
+          "shortDescription": "",
+          "cover_image_url": "dHVpL3RodW1iXzQwODcwOThfY292ZXJfaGVhZGVyLmpwZWc=",
+          "included": [
+            "Mi1nw6RuZ2lnZXMgV2VpaG5hY2h0c2Vzc2Vu",
+            "MiBXYW5kZXJ1bmdlbg==",
+            "UGFub3JhbWFidXN0b3Vy",
+            "SG90ZWxhYmhvbHVuZyB2b24gYXVzZ2V3w6RobHRlbiBIb3RlbHMgYXVmIEFuZnJhZ2U="
+          ],
+          "excluded": [
+            "Mi1nw6RuZ2lnZXMgV2VpaG5hY2h0c2Vzc2Vu",
+            "MiBXYW5kZXJ1bmdlbg==",
+            "UGFub3JhbWFidXN0b3Vy",
+            "SG90ZWxhYmhvbHVuZyB2b24gYXVzZ2V3w6RobHRlbiBIb3RlbHMgYXVmIEFuZnJhZ2U="
+          ],
+          "highlights": [
+            "QmVzdWNoZW4gU2llIGFtIFdlaWhuYWNodHN0YWcgdmllciBoaXN0b3Jpc2NoZSBTdMOkZHRlIGbDvHIgZWluIHdpcmtsaWNoIGVpbnppZ2FydGlnZXMgZmVzdGxpY2hlcyBFcmxlYm5pcw==",
+            "R2VuaWXDn2VuIFNpZSBkZW4gV2VpaG5hY2h0c2dvdHRlc2RpZW5zdCBpbiBkZXIgd3VuZGVyc2Now7ZuZW4gS2F0aGVkcmFsZSB2b24gQ2FudGVyYnVyeQ==",
+            "QmVzdWNoZW4gU2llIGJlcsO8aG10ZSBTZWhlbnN3w7xyZGlna2VpdGVuIHdpZSBkZW4gQnVja2luZ2hhbSBQYWxhY2U=",
+            "R8O2bm5lbiBTaWUgc2ljaCBlaW4gdHJhZGl0aW9uZWxsZXMgV2VpaG5hY2h0c2Vzc2VuIG1pdCBQdXRlIHVuZCBhbGxlbSB3YXMgZGF6dSBnZWjDtnJ0"
+          ],
+          "instantConfirmation": "MjUuIERlemVtYmVyIDIwMTk=",
+          "instantDelivery": "Vm91Y2hlcnMgbXVzdCBiZSBwcmludGVkLg==",
+          "duration": "MCBEYXlz",
+          "latitude": "MC4wMDAwMDAwMDA=",
+          "longitude": "MC4wMDAwMDAwMDA=",
+          "prod_featrd": null,
+          "excptn_sort": null,
+          "ovrd_sort": null,
+          "units": [
+            {
+              "id": "unit_c1709f42-297e-4f7e-bd6b-3e77d4622d8a",
+              "internalName": "adult",
+              "minAge": "0",
+              "maxAge": "100",
+              "paxCount": "1"
+            },
+            {
+              "id": "unit_dc59491e-3a2f-4d47-8f84-8f7b7fd6e20e",
+              "internalName": "child",
+              "minAge": "0",
+              "maxAge": "100",
+              "paxCount": "1"
+            },
+            {
+              "id": "unit_03c45d0b-9300-4eff-a79c-ca56abbb4ed7",
+              "internalName": "senior",
+              "minAge": "0",
+              "maxAge": "100",
+              "paxCount": "1"
+            },
+            {
+              "id": "unit_af7cb0fe-5663-4417-966a-3fbf3109a1f3",
+              "internalName": "Family",
+              "minAge": "0",
+              "maxAge": "100",
+              "paxCount": "4"
+            }
+          ]
+
+        }
+
+      }
+    }
+  ]
+}

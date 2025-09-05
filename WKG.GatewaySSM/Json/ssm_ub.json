@@ -1,0 +1,48 @@
+{
+  "SuppMapId": "UB",
+  "Transfer": [
+    {
+      "Lang": "en-GB",
+      "TransferDtls": {
+        "UberBkngFee": "7.00",
+        "UberAllCars": "1"
+      },
+      "Product": [
+        {
+          "JourneyTyp": "U",
+          "ProdId": "4603"
+        }
+      ],
+      "VchlDtls": [
+        {
+          "VchlId": "access",
+          "NoOfLuggage": "2"
+        },
+        {
+          "VchlId": "assist",
+          "NoOfLuggage": "2"
+        },
+        {
+          "VchlId": "comfort",
+          "NoOfLuggage": "2"
+        },
+        {
+          "VchlId": "exec",
+          "NoOfLuggage": "2"
+        },
+        {
+          "VchlId": "lux",
+          "NoOfLuggage": "2"
+        },
+        {
+          "VchlId": "uberx",
+          "NoOfLuggage": "2"
+        },
+        {
+          "VchlId": "uberxl",
+          "NoOfLuggage": "4"
+        }
+      ]
+    }
+  ]
+}

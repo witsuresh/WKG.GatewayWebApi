@@ -1,0 +1,577 @@
+{
+  "AvalDtls": [
+    {
+      "Srl": 1,
+      "DprtDttm": "07-Jun-2025 18:30",
+      "ArvlDttm": "07-Jun-2025 20:45",
+      "Durtn": {
+        "Hrs": "02",
+        "Mnts": "15"
+      },
+      "DprtLoc": "Heathrow Airport (T5)",
+      "ArvlLoc": "London (Baker Street Stn)",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 1,
+          "ServiceNo": "030",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 18:30",
+          "DprtDttm": "07-Jun-2025 18:30",
+          "ArvlDttm": "07-Jun-2025 19:50",
+          "Durtn": {
+            "Hrs": "01",
+            "Mnts": "20"
+          },
+          "DprtLoc": "Heathrow Airport (T5)",
+          "ArvlLoc": "London",
+          "DprtLocCd": "57230",
+          "ArvlLocCd": "57366",
+          "DprtStop": ",Arrivals forecourt, Stops 11-15",
+          "ArvlStop": ",Victoria Coach Station, Arrivals Hall",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "40"
+          }
+        },
+        {
+          "SgmntSrl": 2,
+          "ServiceNo": "A1",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 20:30",
+          "DprtDttm": "07-Jun-2025 20:30",
+          "ArvlDttm": "07-Jun-2025 20:45",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "15"
+          },
+          "DprtLoc": "London",
+          "ArvlLoc": "London (Baker Street Stn)",
+          "DprtLocCd": "57366",
+          "ArvlLocCd": "57378",
+          "DprtStop": ",Victoria Coach Station, Departures Hall",
+          "ArvlStop": ",Gloucester Place, Stop S (Allsop Arms)",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "00"
+          }
+        }
+      ],
+      "ArvsFrst": 0,
+      "DprtsFrst": 0,
+      "Chpst": 4,
+      "TcktsLft": 53,
+      "GrossPrice": "16.00",
+      "NetPrice": "16.00",
+      "DprtStnCd": "57230",
+      "ArvlStnCd": "57378",
+      "JourneyId": "NTcyMzB8NTczNzh8MjAyNTA2MDdUMTgzMDAwfENTVHwxNi4wMHwwfDE2LjAwfEFaTlgwMzB8OExOWEExfDU3MzY2"
+    },
+    {
+      "Srl": 2,
+      "DprtDttm": "07-Jun-2025 19:15",
+      "ArvlDttm": "07-Jun-2025 21:45",
+      "Durtn": {
+        "Hrs": "02",
+        "Mnts": "30"
+      },
+      "DprtLoc": "Heathrow Airport (T5)",
+      "ArvlLoc": "London (Baker Street Stn)",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 1,
+          "ServiceNo": "025",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 19:15",
+          "DprtDttm": "07-Jun-2025 19:15",
+          "ArvlDttm": "07-Jun-2025 20:35",
+          "Durtn": {
+            "Hrs": "01",
+            "Mnts": "20"
+          },
+          "DprtLoc": "Heathrow Airport (T5)",
+          "ArvlLoc": "London",
+          "DprtLocCd": "57230",
+          "ArvlLocCd": "57366",
+          "DprtStop": ",Arrivals forecourt, Stops 11-15",
+          "ArvlStop": ",Victoria Coach Station, Arrivals Hall",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "55"
+          }
+        },
+        {
+          "SgmntSrl": 2,
+          "ServiceNo": "A1",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 21:30",
+          "DprtDttm": "07-Jun-2025 21:30",
+          "ArvlDttm": "07-Jun-2025 21:45",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "15"
+          },
+          "DprtLoc": "London",
+          "ArvlLoc": "London (Baker Street Stn)",
+          "DprtLocCd": "57366",
+          "ArvlLocCd": "57378",
+          "DprtStop": ",Victoria Coach Station, Departures Hall",
+          "ArvlStop": ",Gloucester Place, Stop S (Allsop Arms)",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "00"
+          }
+        }
+      ],
+      "ArvsFrst": 1,
+      "DprtsFrst": 1,
+      "Chpst": 0,
+      "TcktsLft": 53,
+      "GrossPrice": "14.00",
+      "NetPrice": "14.00",
+      "DprtStnCd": "57230",
+      "ArvlStnCd": "57378",
+      "JourneyId": "NTcyMzB8NTczNzh8MjAyNTA2MDdUMTkxNTAwfENTVHwxNC4wMHwwfDE0LjAwfEJWTlgwMjV8OE1OWEExfDU3MzY2"
+    },
+    {
+      "Srl": 3,
+      "DprtDttm": "07-Jun-2025 19:25",
+      "ArvlDttm": "07-Jun-2025 22:25",
+      "Durtn": {
+        "Hrs": "03",
+        "Mnts": "00"
+      },
+      "DprtLoc": "Heathrow Airport (T5)",
+      "ArvlLoc": "London (Baker Street Stn)",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 1,
+          "ServiceNo": "201",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 19:25",
+          "DprtDttm": "07-Jun-2025 19:25",
+          "ArvlDttm": "07-Jun-2025 19:40",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "15"
+          },
+          "DprtLoc": "Heathrow Airport (T5)",
+          "ArvlLoc": "Heathrow Airport",
+          "DprtLocCd": "57230",
+          "ArvlLocCd": "57286",
+          "DprtStop": ",Arrivals forecourt",
+          "ArvlStop": ",Central Bus Station",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "40"
+          }
+        },
+        {
+          "SgmntSrl": 2,
+          "ServiceNo": "504",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 20:20",
+          "DprtDttm": "07-Jun-2025 20:20",
+          "ArvlDttm": "07-Jun-2025 21:05",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "45"
+          },
+          "DprtLoc": "Heathrow Airport",
+          "ArvlLoc": "London",
+          "DprtLocCd": "57286",
+          "ArvlLocCd": "57366",
+          "DprtStop": ",Central Bus Station",
+          "ArvlStop": ",Victoria Coach Station, Arrivals Hall",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "55"
+          }
+        },
+        {
+          "SgmntSrl": 3,
+          "ServiceNo": "A2",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 22:00",
+          "DprtDttm": "07-Jun-2025 22:00",
+          "ArvlDttm": "07-Jun-2025 22:25",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "25"
+          },
+          "DprtLoc": "London",
+          "ArvlLoc": "London (Baker Street Stn)",
+          "DprtLocCd": "57366",
+          "ArvlLocCd": "57378",
+          "DprtStop": ",Victoria Coach Station, Departures Hall",
+          "ArvlStop": ",Gloucester Place, Stop S (Allsop Arms)",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "00"
+          }
+        }
+      ],
+      "ArvsFrst": 2,
+      "DprtsFrst": 2,
+      "Chpst": 6,
+      "TcktsLft": 53,
+      "GrossPrice": "20.20",
+      "NetPrice": "20.20",
+      "DprtStnCd": "57230",
+      "ArvlStnCd": "57378",
+      "JourneyId": "NTcyMzB8NTczNzh8MjAyNTA2MDdUMTkyNTAwfENTVHwyMC4yMHwwfDIwLjIwfEhVTlgyMDF8UUpOWDUwNHw1Nk5YQTJ8NTcyODZ8NTczNjY="
+    },
+    {
+      "Srl": 4,
+      "DprtDttm": "07-Jun-2025 19:25",
+      "ArvlDttm": "07-Jun-2025 22:25",
+      "Durtn": {
+        "Hrs": "03",
+        "Mnts": "00"
+      },
+      "DprtLoc": "Heathrow Airport (T5)",
+      "ArvlLoc": "London (Baker Street Stn)",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 1,
+          "ServiceNo": "201",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 19:25",
+          "DprtDttm": "07-Jun-2025 19:25",
+          "ArvlDttm": "07-Jun-2025 19:40",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "15"
+          },
+          "DprtLoc": "Heathrow Airport (T5)",
+          "ArvlLoc": "Heathrow Airport",
+          "DprtLocCd": "57230",
+          "ArvlLocCd": "57286",
+          "DprtStop": ",Arrivals forecourt",
+          "ArvlStop": ",Central Bus Station",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "50"
+          }
+        },
+        {
+          "SgmntSrl": 2,
+          "ServiceNo": "403",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 20:30",
+          "DprtDttm": "07-Jun-2025 20:30",
+          "ArvlDttm": "07-Jun-2025 21:20",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "50"
+          },
+          "DprtLoc": "Heathrow Airport",
+          "ArvlLoc": "London",
+          "DprtLocCd": "57286",
+          "ArvlLocCd": "57366",
+          "DprtStop": ",Central Bus Station",
+          "ArvlStop": ",Victoria Coach Station, Arrivals Hall",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "40"
+          }
+        },
+        {
+          "SgmntSrl": 3,
+          "ServiceNo": "A2",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 22:00",
+          "DprtDttm": "07-Jun-2025 22:00",
+          "ArvlDttm": "07-Jun-2025 22:25",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "25"
+          },
+          "DprtLoc": "London",
+          "ArvlLoc": "London (Baker Street Stn)",
+          "DprtLocCd": "57366",
+          "ArvlLocCd": "57378",
+          "DprtStop": ",Victoria Coach Station, Departures Hall",
+          "ArvlStop": ",Gloucester Place, Stop S (Allsop Arms)",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "00"
+          }
+        }
+      ],
+      "ArvsFrst": 3,
+      "DprtsFrst": 3,
+      "Chpst": 7,
+      "TcktsLft": 53,
+      "GrossPrice": "20.20",
+      "NetPrice": "20.20",
+      "DprtStnCd": "57230",
+      "ArvlStnCd": "57378",
+      "JourneyId": "NTcyMzB8NTczNzh8MjAyNTA2MDdUMTkyNTAwfENTVHwyMC4yMHwwfDIwLjIwfEhVTlgyMDF8VUtOWDQwM3w1Nk5YQTJ8NTcyODZ8NTczNjY="
+    },
+    {
+      "Srl": 5,
+      "DprtDttm": "07-Jun-2025 20:25",
+      "ArvlDttm": "07-Jun-2025 22:45",
+      "Durtn": {
+        "Hrs": "02",
+        "Mnts": "20"
+      },
+      "DprtLoc": "Heathrow Airport (T5)",
+      "ArvlLoc": "London (Baker Street Stn)",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 1,
+          "ServiceNo": "025",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 20:25",
+          "DprtDttm": "07-Jun-2025 20:25",
+          "ArvlDttm": "07-Jun-2025 21:40",
+          "Durtn": {
+            "Hrs": "01",
+            "Mnts": "15"
+          },
+          "DprtLoc": "Heathrow Airport (T5)",
+          "ArvlLoc": "London",
+          "DprtLocCd": "57230",
+          "ArvlLocCd": "57366",
+          "DprtStop": ",Arrivals forecourt, Stops 11-15",
+          "ArvlStop": ",Victoria Coach Station, Arrivals Hall",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "50"
+          }
+        },
+        {
+          "SgmntSrl": 2,
+          "ServiceNo": "A1",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 22:30",
+          "DprtDttm": "07-Jun-2025 22:30",
+          "ArvlDttm": "07-Jun-2025 22:45",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "15"
+          },
+          "DprtLoc": "London",
+          "ArvlLoc": "London (Baker Street Stn)",
+          "DprtLocCd": "57366",
+          "ArvlLocCd": "57378",
+          "DprtStop": ",Victoria Coach Station, Departures Hall",
+          "ArvlStop": ",Gloucester Place, Stop S (Allsop Arms)",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "00"
+          }
+        }
+      ],
+      "ArvsFrst": 4,
+      "DprtsFrst": 4,
+      "Chpst": 1,
+      "TcktsLft": 53,
+      "GrossPrice": "14.00",
+      "NetPrice": "14.00",
+      "DprtStnCd": "57230",
+      "ArvlStnCd": "57378",
+      "JourneyId": "NTcyMzB8NTczNzh8MjAyNTA2MDdUMjAyNTAwfENTVHwxNC4wMHwwfDE0LjAwfEJXTlgwMjV8OE5OWEExfDU3MzY2"
+    },
+    {
+      "Srl": 6,
+      "DprtDttm": "07-Jun-2025 21:40",
+      "ArvlDttm": "07-Jun-2025 23:45",
+      "Durtn": {
+        "Hrs": "02",
+        "Mnts": "05"
+      },
+      "DprtLoc": "Heathrow Airport (T5)",
+      "ArvlLoc": "London (Baker Street Stn)",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 1,
+          "ServiceNo": "030",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 21:40",
+          "DprtDttm": "07-Jun-2025 21:40",
+          "ArvlDttm": "07-Jun-2025 22:50",
+          "Durtn": {
+            "Hrs": "01",
+            "Mnts": "10"
+          },
+          "DprtLoc": "Heathrow Airport (T5)",
+          "ArvlLoc": "London",
+          "DprtLocCd": "57230",
+          "ArvlLocCd": "57366",
+          "DprtStop": ",Arrivals forecourt, Stops 11-15",
+          "ArvlStop": ",Victoria Coach Station, Arrivals Hall",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "40"
+          }
+        },
+        {
+          "SgmntSrl": 2,
+          "ServiceNo": "A1",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 23:30",
+          "DprtDttm": "07-Jun-2025 23:30",
+          "ArvlDttm": "07-Jun-2025 23:45",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "15"
+          },
+          "DprtLoc": "London",
+          "ArvlLoc": "London (Baker Street Stn)",
+          "DprtLocCd": "57366",
+          "ArvlLocCd": "57378",
+          "DprtStop": ",Victoria Coach Station, Departures Hall",
+          "ArvlStop": ",Gloucester Place, Stop S (Allsop Arms)",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "00"
+          }
+        }
+      ],
+      "ArvsFrst": 5,
+      "DprtsFrst": 5,
+      "Chpst": 5,
+      "TcktsLft": 53,
+      "GrossPrice": "16.00",
+      "NetPrice": "16.00",
+      "DprtStnCd": "57230",
+      "ArvlStnCd": "57378",
+      "JourneyId": "NTcyMzB8NTczNzh8MjAyNTA2MDdUMjE0MDAwfENTVHwxNi4wMHwwfDE2LjAwfEJVTlgwMzB8OE9OWEExfDU3MzY2"
+    },
+    {
+      "Srl": 7,
+      "DprtDttm": "07-Jun-2025 22:45",
+      "ArvlDttm": "08-Jun-2025 01:23",
+      "Durtn": {
+        "Hrs": "02",
+        "Mnts": "38"
+      },
+      "DprtLoc": "Heathrow Airport (T5)",
+      "ArvlLoc": "London (Baker Street Stn)",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 1,
+          "ServiceNo": "025",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 22:45",
+          "DprtDttm": "07-Jun-2025 22:45",
+          "ArvlDttm": "07-Jun-2025 23:59",
+          "Durtn": {
+            "Hrs": "01",
+            "Mnts": "14"
+          },
+          "DprtLoc": "Heathrow Airport (T5)",
+          "ArvlLoc": "London",
+          "DprtLocCd": "57230",
+          "ArvlLocCd": "57366",
+          "DprtStop": ",Arrivals forecourt, Stops 11-15",
+          "ArvlStop": ",Victoria Coach Station, Arrivals Hall",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "51"
+          }
+        },
+        {
+          "SgmntSrl": 2,
+          "ServiceNo": "A6",
+          "CarrierName": "National Express",
+          "CheckinDttm": "08-Jun-2025 00:50",
+          "DprtDttm": "08-Jun-2025 00:50",
+          "ArvlDttm": "08-Jun-2025 01:23",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "33"
+          },
+          "DprtLoc": "London",
+          "ArvlLoc": "London (Baker Street Stn)",
+          "DprtLocCd": "57366",
+          "ArvlLocCd": "57378",
+          "DprtStop": ",Victoria Coach Station, Departures Hall",
+          "ArvlStop": ",Marylebone Road, Stop V, Old Marylebone Town Hall",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "00"
+          }
+        }
+      ],
+      "ArvsFrst": 6,
+      "DprtsFrst": 6,
+      "Chpst": 2,
+      "TcktsLft": 53,
+      "GrossPrice": "15.20",
+      "NetPrice": "15.20",
+      "DprtStnCd": "57230",
+      "ArvlStnCd": "57378",
+      "JourneyId": "NTcyMzB8NTczNzh8MjAyNTA2MDdUMjI0NTAwfENTVHwxNS4yMHwwfDE1LjIwfEJZTlgwMjV8SkhOWEE2fDU3MzY2"
+    },
+    {
+      "Srl": 8,
+      "DprtDttm": "07-Jun-2025 23:45",
+      "ArvlDttm": "08-Jun-2025 02:41",
+      "Durtn": {
+        "Hrs": "02",
+        "Mnts": "56"
+      },
+      "DprtLoc": "Heathrow Airport (T5)",
+      "ArvlLoc": "London (Baker Street Stn)",
+      "Sgmnts": [
+        {
+          "SgmntSrl": 1,
+          "ServiceNo": "025",
+          "CarrierName": "National Express",
+          "CheckinDttm": "07-Jun-2025 23:45",
+          "DprtDttm": "07-Jun-2025 23:45",
+          "ArvlDttm": "08-Jun-2025 00:50",
+          "Durtn": {
+            "Hrs": "01",
+            "Mnts": "05"
+          },
+          "DprtLoc": "Heathrow Airport (T5)",
+          "ArvlLoc": "London",
+          "DprtLocCd": "57230",
+          "ArvlLocCd": "57366",
+          "DprtStop": ",Arrivals forecourt, Stops 11-15",
+          "ArvlStop": ",Victoria Coach Station, Arrivals Hall",
+          "WtTm": {
+            "Hrs": "01",
+            "Mnts": "25"
+          }
+        },
+        {
+          "SgmntSrl": 2,
+          "ServiceNo": "A2",
+          "CarrierName": "National Express",
+          "CheckinDttm": "08-Jun-2025 02:15",
+          "DprtDttm": "08-Jun-2025 02:15",
+          "ArvlDttm": "08-Jun-2025 02:41",
+          "Durtn": {
+            "Hrs": "00",
+            "Mnts": "26"
+          },
+          "DprtLoc": "London",
+          "ArvlLoc": "London (Baker Street Stn)",
+          "DprtLocCd": "57366",
+          "ArvlLocCd": "57378",
+          "DprtStop": ",Victoria Coach Station, Departures Hall",
+          "ArvlStop": ",Gloucester Place, Stop S (Allsop Arms)",
+          "WtTm": {
+            "Hrs": "00",
+            "Mnts": "00"
+          }
+        }
+      ],
+      "ArvsFrst": 7,
+      "DprtsFrst": 7,
+      "Chpst": 3,
+      "TcktsLft": 53,
+      "GrossPrice": "15.20",
+      "NetPrice": "15.20",
+      "DprtStnCd": "57230",
+      "ArvlStnCd": "57378",
+      "JourneyId": "NTcyMzB8NTczNzh8MjAyNTA2MDdUMjM0NTAwfENTVHwxNS4yMHwwfDE1LjIwfEJaTlgwMjV8MzFOWEEyfDU3MzY2"
+    }
+  ],
+  "Errors": []
+}

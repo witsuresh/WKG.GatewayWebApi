@@ -1,0 +1,54 @@
+{
+  "FareDtls": {
+    "FareId": "88c5ebf5-3e72-4b1a-a9b4-4b328d1fcf5c",
+    "Fares": [
+      {
+        "Srl": 0,
+        "Code": "CST",
+        "Name": "Standard fare - amendable and not refundable",
+        "ShortDesc": "The fare you have selected is amendable but not refundable",
+        "Desc": "This fare is not refundable but the journey date and time can be changed prior to the current departure date and time. Amendments must be made prior to the journey (whether outbound or return) by visiting www.nationalexpress.com/myticket, visiting a National Express Travel shop, National Express Agent or by calling 03717 818181*. An amendment fee will apply so please have your credit/debit card details to hand (you may also pay cash in a ticket office). An excess fare will also be charged, where a higher fare applies to the requested amendment. *Lines are open between 0800 - 1800, 7 days a week",
+        "GrossPrice": "28.00",
+        "Discount": "0.00",
+        "NetPrice": "28.00"
+      },
+      {
+        "Srl": 1,
+        "Code": "CFL",
+        "Name": "Fully flexible fare - amendable and refundable",
+        "ShortDesc": "The fare you have selected is both amendable and refundable (up to 24 hours before travel)",
+        "Desc": "Unlimited amendments can be made any time prior to departure without incurring an amendment fee. Journey amendments can be made to tickets prior to travel by visiting www.nationalexpress.com/myticket, visiting a National Express Travel shop or National Express Agent or by calling 03717 818181*. Refunds can be made up to 24 hours prior to the departure of first journey, however booking fees and insurance as well as other add-on products are not refundable. We cannot offer refunds on part-used tickets. To cancel your ticket and obtain your cancellation reference please call us on 03717 818181, *lines are open between 0800 - 1800, 7 days a week.",
+        "GrossPrice": "42.00",
+        "Discount": "0.00",
+        "NetPrice": "42.00"
+      }
+    ]
+  },
+  "Extras": {
+    "Group0": [
+      {
+        "GroupName": "Change&Go",
+        "SelType": "RADIO",
+        "Code": "H05H019",
+        "Name": "Flexible Add On-Single",
+        "Desc": null,
+        "ReturnTyp": "O",
+        "Price": "15.00",
+        "MaxQty": null
+      }
+    ],
+    "Group1": [
+      {
+        "GroupName": "Excess Luggage",
+        "SelType": "INCREMENT",
+        "Code": "H05H050",
+        "Name": "Single Journey 1 Bag",
+        "Desc": "Expecting to carry a bit extra? All customers have a luggage allowance of: 1 x large suitcase (up to 20 kg) and 1 x piece of soft hand luggage that must fit in the overhead rack or under the seat. To ensure all customers are able to travel with their basic luggage allowance, luggage will be checked when boarding the vehicle. Excess luggage is subject to availability on the day of travel and is not guaranteed. If there is space you will be charged for excess luggage. 2x medium suitcases may be carried instead of 1x large suitcase subject to availability only. For safety reasons, we require hand luggage that is hard-shelled or with wheels to be placed in the hold area, however you will not be charged for this if it is within your luggage allowance. All excess luggage will be carried subject to availability and in line with the Conditions of Carriage. Please see our luggage policy information page for further details.",
+        "ReturnTyp": "O",
+        "Price": "10.00",
+        "MaxQty": 12
+      }
+    ]
+  },
+  "Errors": []
+}

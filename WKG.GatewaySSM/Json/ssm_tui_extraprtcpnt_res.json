@@ -1,0 +1,133 @@
+{
+  "Result": {
+    "ProductId": "384",
+    "BasketId": "530a5f2f-9797-41a4-ae63-ee0b7e9e45c2",
+    "GuestInfo": [
+      {
+        "ExtraId": "firstname",
+        "ExtraTitle": "First name",
+        "DataType": "string",
+        "Format": ""
+      },
+      {
+        "ExtraId": "lastname",
+        "ExtraTitle": "Last name",
+        "DataType": "string",
+        "Format": ""
+      },
+      {
+        "ExtraId": "Phone",
+        "ExtraTitle": "Phone",
+        "DataType": "string",
+        "Format": "Phone",
+        "Placeholder": "+393214567890",
+        "Pattern": "^+d( *d){5,}$"
+      },
+      {
+        "ExtraId": "e_802119",
+        "ExtraTitle": "How did you hear about us?",
+        "DataType": "string",
+        "Format": "",
+        "Placeholder": "",
+        "Pattern": "",
+        "Select": [
+          {
+            "Name": "TripAdvisor / GetYourGuide",
+            "Value": "6905060"
+          },
+          {
+            "Name": "Google Search",
+            "Value": "6905061"
+          }
+        ]
+      }
+
+    ],
+    "ExtraInfo": [
+      {
+        "ExtraId": "Email",
+        "ExtraTitle": "Email",
+        "DataType": "string",
+        "Format": "Date / Email"
+      },
+      {
+        "ExtraId": "lastname",
+        "ExtraTitle": "Last name",
+        "DataType": "string",
+        "Format": ""
+      },
+      {
+        "ExtraId": "Phone",
+        "ExtraTitle": "Phone",
+        "DataType": "string",
+        "Format": "Phone",
+        "Placeholder": "+393214567890",
+        "Pattern": "^+d( *d){5,}$"
+      },
+      {
+        "ExtraId": "e_802119",
+        "ExtraTitle": "How did you hear about us?",
+        "DataType": "string",
+        "Format": "",
+        "Placeholder": "",
+        "Pattern": "",
+        "Select": [
+          {
+            "Name": "TripAdvisor / GetYourGuide",
+            "Value": "6905060"
+          },
+          {
+            "Name": "Google Search",
+            "Value": "6905061"
+          }
+        ]
+      }
+    ],
+    "PrtcpntInfo": [
+      {
+        "BasketItemId": "530a5f2f-9797-41a4-ae63-ee0b7e9e45c2",
+        "PrtcpntItemInfo": [
+          {
+            "PrtcpntId": "nationality",
+            "PrtcpntTitle": "Nationality",
+            "DataType": "string",
+            "Format": ""
+          },
+          {
+            "PrtcpntId": "dob",
+            "PrtcpntTitle": "Dateofbirth",
+            "DataType": "string",
+            "Format": "Date / Email"
+          },
+          {
+            "PrtcpntId": "Phone",
+            "PrtcpntTitle": "Phone",
+            "DataType": "string",
+            "Format": "Phone",
+            "Placeholder": "+393214567890",
+            "Pattern": "^+d( *d){5,}$"
+          },
+          {
+            "PrtcpntId": "e_802119",
+            "PrtcpntTitle": "How did you hear about us?",
+            "DataType": "string",
+            "Format": "",
+            "Placeholder": "",
+            "Pattern": "",
+            "Select": [
+              {
+                "Name": "TripAdvisor / GetYourGuide",
+                "Value": "6905060"
+              },
+              {
+                "Name": "Google Search",
+                "Value": "6905061"
+              }
+            ]
+          }
+        ]
+      }
+
+    ]
+  }
+}

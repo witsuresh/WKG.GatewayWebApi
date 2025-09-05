@@ -1,0 +1,61 @@
+{
+  "Result": {
+    "ProductId": "11ef0091-2046-11e7-9cc9-06a7e332783f",
+    "BasketId": "29020fca-3f3d-47cf-baa4-7dcd0ca2b170",
+    "BasketItem": [
+      {
+        "BasketItemId": "84e8d9c7-83da-4be3-81e4-054eee75387b",
+        "Status": "PREBOOK_OK",
+        "Quantity": "1",
+        "PricePerQty": "62.00",
+        "Type": "musement",
+        "MaxConfirmTime": "0 Days",
+        "MaxConfirm_Days": "0",
+        "MaxConfirm_Hours": "",
+        "MaxConfirm_Minutes": "",
+        "Date": "25-Jul-2025",
+        "Time": "08:30",
+        "SuppDiffNam": "Family (6-99)",
+        "SuppDiffCode": "reduced-family",
+        "SuppDiffId": "17553364391",
+        "ItemPrice": "62.00"
+      },
+      {
+        "BasketItemId": "77e02f0f-f38b-4411-8aae-cf9065b0fd1d",
+        "Status": "PREBOOK_OK",
+        "Quantity": "1",
+        "PricePerQty": "62.00",
+        "Type": "musement",
+        "MaxConfirmTime": "0 Days",
+        "MaxConfirm_Days": "0",
+        "MaxConfirm_Hours": "",
+        "MaxConfirm_Minutes": "",
+        "Date": "25-Jul-2025",
+        "Time": "08:30",
+        "SuppDiffNam": "Family (6-99)",
+        "SuppDiffCode": "reduced-family",
+        "SuppDiffId": "17553364392",
+        "ItemPrice": "62.00"
+      },
+      {
+        "BasketItemId": "882973ab-d04c-4973-b1a1-fac1116ed811",
+        "Status": "PREBOOK_OK",
+        "Quantity": "1",
+        "PricePerQty": "26.00",
+        "Type": "musement",
+        "MaxConfirmTime": "0 Days",
+        "MaxConfirm_Days": "0",
+        "MaxConfirm_Hours": "",
+        "MaxConfirm_Minutes": "",
+        "Date": "25-Jul-2025",
+        "Time": "08:30",
+        "SuppDiffNam": "Adult (18-64)",
+        "SuppDiffCode": "adult",
+        "SuppDiffId": "17553364393",
+        "ItemPrice": "26.00"
+      }
+    ],
+    "TotalPrice": "150.00"
+  },
+  "Errors": []
+}

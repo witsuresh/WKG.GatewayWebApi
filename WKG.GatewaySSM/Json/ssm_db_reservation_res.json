@@ -1,0 +1,15 @@
+{
+  "Onward": {
+    "RsrvId": "RCTXGSTE",
+    "TotalPrice": "50.49",
+    "RsrvSts": true,
+    "RsrvError": ""
+  },
+  "Return": {
+    "RsrvId": "RCTXGSGE",
+    "TotalPrice": "50.49",
+    "RsrvSts": true,
+    "RsrvError": ""
+  },
+  "Errors": []
+}

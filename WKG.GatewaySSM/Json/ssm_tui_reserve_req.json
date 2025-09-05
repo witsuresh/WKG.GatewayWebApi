@@ -1,0 +1,30 @@
+{
+  "Poscd": "SSM",
+  "SuppMapId": "LTD",
+  "SSMId": "WIT001",
+  "ProductId": "123",
+  "PickupId": "",
+  "PickupLocNam": "",
+  "PickupLat": "",
+  "PickupLon": "",
+  "tckt_typ_cd": "",
+  "tckt_typ_nam": "",
+  "slot_tm": "",
+  "Tickets": [
+    {
+      "type": "musement",
+      "supp_diff_id": "4445305482",
+      "holder_code": "child",
+      "quantity": "1"
+
+    },
+    {
+      "type": "musement",
+      "supp_diff_id": "4445305483",
+      "holder_code": "adult",
+      "quantity": "1"
+
+    }
+  ]
+}
+

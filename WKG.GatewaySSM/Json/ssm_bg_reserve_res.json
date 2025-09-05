@@ -1,0 +1,31 @@
+{
+  "Result": {
+    "ProductId": "1c6566cf-adb8-49f3-b2ad-6213da747d51",
+    "BasketId": "1cf96cd3-399a-41ed-91ec-196c8a09aa86",
+    "BasketSuppRef": "3NXFPAZE",
+    "BasketStatus": "ON_HOLD",
+    "BasketItem": [
+      {
+        "BasketItemId": "8cc75e46-a6b9-4292-8129-f141b04606e6",
+        "BasketItemSuppRef": "X04Q36P7",
+        "Status": "ON_HOLD",
+        "ItemPrice": "69.99",
+        "SuppDiffName": "Adult (16-100)",
+        "SuppDiffCode": "Adult",
+        "SuppDiffId": "unit_0ae2cc84-89b0-4c4f-b679-ab971916028a"
+      },
+      {
+        "BasketItemId": "00a993f1-77f2-449e-aafd-838c17cd6f68",
+        "BasketItemSuppRef": "7WC0TV0S",
+        "Status": "ON_HOLD",
+        "ItemPrice": "229.99",
+        "SuppDiffName": "Family (0-100)",
+        "SuppDiffCode": "Family",
+        "SuppDiffId": "unit_41cc3b1b-de70-4abc-a7cd-5f81c6b833c1"
+      }
+    ],
+    "TotalPrice": "299.98",
+    "ExpiryMinutes": "25"
+  },
+  "Errors": []
+}

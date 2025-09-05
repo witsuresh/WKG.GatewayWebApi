@@ -1,0 +1,104 @@
+{
+  "DepStncd": "CHGVAGGR",
+  "DepDttm": "18-Mar-2025 18:00",
+  "ArrStncd": "ESBCNEDA",
+  "ArrDttm": "19-Mar-2025 06:00",
+  "RtnDepDttm": "",
+  "RtnArrDttm": "",
+  "LangCd": "en-GB",
+  "CrncyCd": "GBP",
+  "CarrierId": "AOWL",
+  "CarrierTyp": "BUS",
+  "FareCd": "FARE-2",
+  "FareNam": "SUPERFLEX",
+  "SSMId": "SSMDB",
+  "Poscd": "SSM",
+  "Psngers": [
+    {
+      "PsngrSrl": 1,
+      "Flds": [
+        {
+          "FldId": "first_name",
+          "FldTxt": "",
+          "FldVal": "test"
+        },
+        {
+          "FldId": "last_name",
+          "FldTxt": "",
+          "FldVal": "test"
+        },
+        {
+          "FldId": "type",
+          "FldTxt": "Adult (26 - 59)",
+          "FldVal": "PNOS"
+        }
+      ]
+    }
+  ],
+  "BkngDtls": [
+    {
+      "FldId": "email",
+      "FldTxt": "",
+      "FldVal": "suresh.p@webstorm-it.com"
+    },
+    {
+      "FldId": "phone",
+      "FldTxt": "",
+      "FldVal": "7894561230"
+    }
+  ],
+  "OnwardAmendable": true,
+  "ReturnAmendable": null,
+  "OnwardTicketsLeft": 30,
+  "ReturnTicketsLeft": null,
+  "OnwardExtras": [
+    {
+      "FldId": "BICI",
+      "FldTxt": "",
+      "FldQnty": 1,
+      "FldPrcPerQnty": "16.83"
+    },
+    {
+      "FldId": "BAG",
+      "FldTxt": "",
+      "FldQnty": 1,
+      "FldPrcPerQnty": "12.62"
+    }
+  ],
+  "ReturnExtras": [],
+  "OnwardSgmnts": [
+    {
+      "SgmntSrl": 0,
+      "CarrierId": "AOWL",
+      "CarrierTyp": "BUS",
+      "DprtDttm": "18-Mar-2025 18:00",
+      "ArvlDttm": "19-Mar-2025 06:00",
+      "Durtn": {
+        "Hrs": "12",
+        "Mnts": "0"
+      },
+      "DprtLoc": "Geneva Bus Station",
+      "ArvlLoc": "Barcelona Bus Station North",
+      "DprtStnCd": "CHGVAGGR",
+      "ArvlStnCd": "ESBCNEDA",
+      "Ftrs": [],
+      "WtTm": null
+    }
+  ],
+  "ReturnSgmnts": [],
+  "OnwardFrClsFtrs": [
+    {
+      "Id": "AOWL-AMEN",
+      "Cd": "AMEN",
+      "Nam": "Amendable",
+      "Desc": "The ticket is amendable."
+    },
+    {
+      "Id": "AOWL-REFU",
+      "Cd": "REFU",
+      "Nam": "Fully refundable",
+      "Desc": "More than 7 days before the departure - refund full amount of ticket price. Between 7 days and 48 hours before the departure - 10% charge of ticket price. Between 48 and 24 hours before the departure - 20% charge of ticket price. Less than 24 hours before the departure - 30% charge of ticket price. Tickets can only be cancelled if the request is made at least 2 hours before the departure."
+    }
+  ],
+  "ReturnFrClsFtrs": []
+}

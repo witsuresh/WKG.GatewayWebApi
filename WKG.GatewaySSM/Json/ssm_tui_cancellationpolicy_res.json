@@ -1,0 +1,21 @@
+{
+  "Result": [
+    {
+      "Uuid": "df542cb8-8fca-44d0-94e6-715399c783f0",
+      "Days": "1",
+      "Hours": "1",
+      "Minutes": "30",
+      "PriceType": "P/F",
+      "Price": "50.00"
+
+    },
+    {
+      "Uuid": "df542cb8-8fca-44d0-94e6-715399c783f0",
+      "Days": "2",
+      "Hours": "1",
+      "Minutes": "30",
+      "PriceType": "Percentage/Fixed",
+      "Price": "75.00"
+    }
+  ]
+}

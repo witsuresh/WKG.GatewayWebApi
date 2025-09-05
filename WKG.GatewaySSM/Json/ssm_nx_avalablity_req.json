@@ -1,0 +1,20 @@
+{
+  "DprtLocCd": "57230",
+  "ArvlLocCd": "57378",
+  "DprtDttm": "2025-05-25 10:20",
+  "DprtArvlIndctrNX": "DepartAfter",
+  "DirectionNX": "outbound",
+  "JrnyTypNX": "single",
+  "OutbndJrnyIdNX": "",
+  "PsngrLocTypNX": "A",
+  "PsngrSmryNX": [
+    {
+      "DiffCd": "DomesticAdults",
+      "DiffQty": "2"
+    }
+  ],
+  "SSMId": "SSMDB",
+  "Empcd": "13036",
+  "Outlet": "IN",
+  "Poscd": "SSM"
+}

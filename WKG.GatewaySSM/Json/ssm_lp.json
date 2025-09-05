@@ -1,0 +1,45 @@
+{
+  "SuppMapId": "LP",
+  "TourPass": [
+    {
+      "Lang": "de-DE",
+      "TourPassDtls": {
+        "email_req": true,
+        "mobile_req": true,
+        "lp_bkng_fee": "",
+        "title": "lp_prod_nam",        
+        "descriptionhead": "lp_info_head",
+        "description": "lp_info_desc",
+        "cover_image_url": "dHVpL3RodW1iXzQwODcwOThfY292ZXJfaGVhZGVyLmpwZWc=",
+        "notes": [
+          "QmVzdWNoZW4gU2llIGFtIFdlaWhuYWNodHN0YWcgdmllciBoaXN0b3Jpc2NoZSBTdMOkZHRlIGbDvHIgZWluIHdpcmtsaWNoIGVpbnppZ2FydGlnZXMgZmVzdGxpY2hlcyBFcmxlYm5pcw==",
+          "R2VuaWXDn2VuIFNpZSBkZW4gV2VpaG5hY2h0c2dvdHRlc2RpZW5zdCBpbiBkZXIgd3VuZGVyc2Now7ZuZW4gS2F0aGVkcmFsZSB2b24gQ2FudGVyYnVyeQ==",
+          "QmVzdWNoZW4gU2llIGJlcsO8aG10ZSBTZWhlbnN3w7xyZGlna2VpdGVuIHdpZSBkZW4gQnVja2luZ2hhbSBQYWxhY2U=",
+          "R8O2bm5lbiBTaWUgc2ljaCBlaW4gdHJhZGl0aW9uZWxsZXMgV2VpaG5hY2h0c2Vzc2VuIG1pdCBQdXRlIHVuZCBhbGxlbSB3YXMgZGF6dSBnZWjDtnJ0"
+        ],
+        "Product": {
+          "ProdDtls": [
+            {
+              "id": "lp_prod_id",
+              "title": "lp_prod_nam",
+              "DiffDtls": [
+                {
+                  "id": "ART",
+                  "name": "Adult",
+                  "price": "10.00"
+                },
+                {
+                  "id": "CRT",
+                  "name": "Child",
+                  "price": "5.00"
+                }
+              ]
+
+            }
+          ]
+        }
+      }
+      
+    }
+  ]
+}

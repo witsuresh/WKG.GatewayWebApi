@@ -1,0 +1,42 @@
+{
+  "Poscd": "SSM",
+  "SSMId": "WIT001",
+  "SuppDtls": [
+    {
+      "SuppMapId": "UB",
+      "JourneyTyp": "U",
+      "ProductId": "4603"
+
+    },
+    {
+      "SuppMapId": "MJ",
+      "JourneyTyp": "O",
+      "ProductId": "4603"
+
+    }
+  ],  
+  "UberRateType": "?OR",
+  "Reserve": "?true",
+  "PickupTime": "01-Mar-2024 10:25",
+  "Pax": "?1",
+  "Luggage": "?1",
+  "SmallLuggage": "?0",
+  "XLItems": "?0",
+  "Handlg": "?0",
+  "StopList": [
+    {
+      "Order": "1",
+      "Address": "Buckingham Palace, London",
+      "Postcode": "SW1A 1AA",
+      "Latitude": "51.501364",
+      "Longitude": "-0.14189"
+    },
+    {
+      "Order": "2",
+      "Address": "Heathrow Airport Terminal 4",
+      "Postcode": "TW6 3XA",
+      "Latitude": "51.4582700000",
+      "Longitude": "-0.4454400000"
+    }
+  ]
+}

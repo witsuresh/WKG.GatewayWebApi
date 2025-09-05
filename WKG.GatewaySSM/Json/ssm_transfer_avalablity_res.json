@@ -1,0 +1,119 @@
+{
+  "TransferAvailabilityRS": {
+    "Ssin": "BHRC01Mar2024104148857A30962596",
+    "SupplierVehicles": [
+      {
+        "SuppMapId": "MJ",
+        "Vehicles": [
+          {
+            "VehicleId": "7",
+            "Price": "27.99",
+            "Message": ""
+          },
+          {
+            "VehicleId": "2",
+            "Price": "35",
+            "Message": ""
+          },
+          {
+            "VehicleId": "4",
+            "Price": "50",
+            "Message": ""
+          }
+        ]
+      },
+      {
+        "SuppMapId": "UB",
+        "LCurrency": "CZK",
+        "ConvRate": "0.0410",
+        "Vehicles": [
+          {
+            "ProductId": "aebd381b-6065-4647-87c9-444910ee88d7",
+            "VehicleId": "uberx",
+            "VehicleName": "UberX",
+            "Message": null,
+            "Description": "Affordable everyday trips",
+            "NoOfSeats": "4",
+            "ReserveAplcbl": "False",
+            "ReserveSTM": "30",
+            "ReserveFCTM": "60",
+            "FareId": "dfbc5f58-de9a-409a-9ed7-9364735c0491",
+            "PickupEstimate": "6",
+            "Price": "8.088070",
+            "LPrice": "197.27",
+            "JobPriceType": "Fare",
+            "FareExpAt": "1.7528392E+09",
+            "DistanceUnit": "km",
+            "Distance": "3.63",
+            "DurationScnds": "1193",
+            "Currency": "EUR"
+          },
+          {
+            "ProductId": "67c4822b-d1cd-4007-bf4a-786a6a4d14ef",
+            "VehicleId": "comfort",
+            "VehicleName": "Comfort",
+            "Message": null,
+            "Description": "Newer cars with extra legroom",
+            "NoOfSeats": "4",
+            "ReserveAplcbl": "False",
+            "ReserveSTM": "30",
+            "ReserveFCTM": "60",
+            "FareId": "774dfa57-b84d-46f5-b356-30adbd514d7c",
+            "PickupEstimate": "5",
+            "Price": "9.960540",
+            "LPrice": "242.94",
+            "JobPriceType": "Fare",
+            "FareExpAt": "1.7528392E+09",
+            "DistanceUnit": "km",
+            "Distance": "3.63",
+            "DurationScnds": "1155",
+            "Currency": "EUR"
+          },
+          {
+            "ProductId": "6bc450c3-a7d7-4503-9d11-ae603c71f435",
+            "VehicleId": "uberxl",
+            "VehicleName": "UberXL",
+            "Message": null,
+            "Description": "Affordable rides for groups up to 6",
+            "NoOfSeats": "6",
+            "ReserveAplcbl": "False",
+            "ReserveSTM": "30",
+            "ReserveFCTM": "60",
+            "FareId": "a4ce4f40-1d3c-4563-b16b-fd392c628ce6",
+            "PickupEstimate": "5",
+            "Price": "14.059310",
+            "LPrice": "342.91",
+            "JobPriceType": "Fare",
+            "FareExpAt": "1.7528392E+09",
+            "DistanceUnit": "km",
+            "Distance": "3.63",
+            "DurationScnds": "1118",
+            "Currency": "EUR"
+          },
+          {
+            "ProductId": "004e6713-039b-4923-bf89-da1cd94fd225",
+            "VehicleId": "uberairport",
+            "VehicleName": "Uber Airport",
+            "Message": null,
+            "Description": "High end cars, experienced Airport drivers",
+            "NoOfSeats": "4",
+            "ReserveAplcbl": "False",
+            "ReserveSTM": "30",
+            "ReserveFCTM": "60",
+            "FareId": "441a9b80-9348-44ba-9548-33cb89878e8d",
+            "PickupEstimate": "4",
+            "Price": "14.693170",
+            "LPrice": "358.37",
+            "JobPriceType": "Fare",
+            "FareExpAt": "1.7528392E+09",
+            "DistanceUnit": "km",
+            "Distance": "3.63",
+            "DurationScnds": "1125",
+            "Currency": "EUR"
+          }
+        ]
+      }
+    ],    
+    "Errors": ""
+  }
+}

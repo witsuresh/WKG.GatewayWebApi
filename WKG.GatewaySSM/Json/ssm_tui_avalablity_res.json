@@ -1,0 +1,52 @@
+{
+  "Result": [
+    {
+      "ratetypecd": "tour",
+      "rateslots": [
+        {
+          "time": "9:00",
+          "rate": [
+            {
+              "diff_name": "Adult",
+              "holder_code": "",
+              "supp_diff_id": "",
+              "min_buy": "",
+              "max_buy": "",
+              "availability": "",
+              "currency": "",
+              "value": "",
+              "type": "musement"
+            },
+            {
+              "diff_name": "child",
+              "holder_code": "",
+              "supp_diff_id": "",
+              "min_buy": "",
+              "max_buy": "",
+              "availability": "",
+              "currency": "",
+              "value": "",
+              "type": "musement"
+            }
+
+          ]
+        },
+        {
+          "time": "10:00",
+          "rate": [
+            {
+
+
+            }
+
+          ]
+        }
+
+      ]
+    },
+    {
+      "ratetypecd": "tourwithlunch"
+
+    }
+  ]
+}

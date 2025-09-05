@@ -1,0 +1,140 @@
+{
+  "FlightInfo": [
+    {
+      "IATA": "LHR",
+      "FlightDtls": [
+        {
+
+          "TodayDtls": {
+            "flght_dt": "MQ==",
+            "Today": [
+              {
+                "Departure": [
+                  {
+                    "flght_sts": "MQ==",
+                    "arln_nam": "TXVzaWNhbA==",
+                    "flght_iata": "TXVzaWNhbA==",
+                    "dep_arprt": "TXVzaWNhbA==",
+                    "dep_iata": "TXVzaWNhbA==",
+                    "dep_trmnl": "TXVzaWNhbA==",
+                    "dep_gate": "TXVzaWNhbA==",
+                    "dep_time": "TXVzaWNhbA==",
+                    "dep_city_nam": "TXVzaWNhbA==",
+                    "arr_arprt": "TXVzaWNhbA==",
+                    "arr_iata": "TXVzaWNhbA==",
+                    "arr_trmnl": "TXVzaWNhbA==",
+                    "arr_gate": "TXVzaWNhbA==",
+                    "arr_time": "TXVzaWNhbA==",
+                    "arr_city_nam": "TXVzaWNhbA==",
+                    "code_share_iatas": "TXVzaWNhbA==",
+                    "check_in_from": "TXVzaWNhbA==",
+                    "dep_schdld_tm": "",
+                    "arr_schdld_tm": ""
+
+                  },
+                  {
+                    "flght_sts": "MQ==",
+                    "arln_nam": "TXVzaWNhbA==",
+                    "flght_iata": "TXVzaWNhbA==",
+                    "dep_arprt": "TXVzaWNhbA==",
+                    "dep_iata": "TXVzaWNhbA==",
+                    "dep_trmnl": "TXVzaWNhbA==",
+                    "dep_gate": "TXVzaWNhbA==",
+                    "dep_time": "TXVzaWNhbA==",
+                    "dep_city_nam": "TXVzaWNhbA==",
+                    "arr_arprt": "TXVzaWNhbA==",
+                    "arr_iata": "TXVzaWNhbA==",
+                    "arr_trmnl": "TXVzaWNhbA==",
+                    "arr_gate": "TXVzaWNhbA==",
+                    "arr_time": "TXVzaWNhbA==",
+                    "arr_city_nam": "TXVzaWNhbA==",
+                    "code_share_iatas": "TXVzaWNhbA==",
+                    "check_in_from": "TXVzaWNhbA=="
+
+                  }
+
+                ],
+                "Arrival": [
+                  {
+                    "flght_sts": "MQ==",
+                    "arln_nam": "TXVzaWNhbA==",
+                    "flght_iata": "TXVzaWNhbA==",
+                    "dep_arprt": "TXVzaWNhbA==",
+                    "dep_iata": "TXVzaWNhbA==",
+                    "dep_trmnl": "TXVzaWNhbA==",
+                    "dep_gate": "TXVzaWNhbA==",
+                    "dep_time": "TXVzaWNhbA==",
+                    "dep_city_nam": "TXVzaWNhbA==",
+                    "arr_arprt": "TXVzaWNhbA==",
+                    "arr_iata": "TXVzaWNhbA==",
+                    "arr_trmnl": "TXVzaWNhbA==",
+                    "arr_gate": "TXVzaWNhbA==",
+                    "arr_time": "TXVzaWNhbA==",
+                    "arr_city_nam": "TXVzaWNhbA==",
+                    "code_share_iatas": "TXVzaWNhbA=="
+
+                  }
+                ]
+              }
+            ]
+
+          },
+          "TomorrowDtls": {
+            "flght_dt": "MQ==",
+            "Tomorrow": [
+              {
+                "Departure": [
+                  {
+                    "flght_sts": "MQ==",
+                    "arln_nam": "TXVzaWNhbA==",
+                    "flght_iata": "TXVzaWNhbA==",
+                    "dep_arprt": "TXVzaWNhbA==",
+                    "dep_iata": "TXVzaWNhbA==",
+                    "dep_trmnl": "TXVzaWNhbA==",
+                    "dep_gate": "TXVzaWNhbA==",
+                    "dep_time": "TXVzaWNhbA==",
+                    "dep_city_nam": "TXVzaWNhbA==",
+                    "arr_arprt": "TXVzaWNhbA==",
+                    "arr_iata": "TXVzaWNhbA==",
+                    "arr_trmnl": "TXVzaWNhbA==",
+                    "arr_gate": "TXVzaWNhbA==",
+                    "arr_time": "TXVzaWNhbA==",
+                    "arr_city_nam": "TXVzaWNhbA==",
+                    "code_share_iatas": "TXVzaWNhbA==",
+                    "check_in_from": "TXVzaWNhbA=="
+
+                  }
+                ],
+                "Arrival": [
+                  {
+                    "flght_sts": "MQ==",
+                    "arln_nam": "TXVzaWNhbA==",
+                    "flght_iata": "TXVzaWNhbA==",
+                    "dep_arprt": "TXVzaWNhbA==",
+                    "dep_iata": "TXVzaWNhbA==",
+                    "dep_trmnl": "TXVzaWNhbA==",
+                    "dep_gate": "TXVzaWNhbA==",
+                    "dep_time": "TXVzaWNhbA==",
+                    "dep_city_nam": "TXVzaWNhbA==",
+                    "arr_arprt": "TXVzaWNhbA==",
+                    "arr_iata": "TXVzaWNhbA==",
+                    "arr_trmnl": "TXVzaWNhbA==",
+                    "arr_gate": "TXVzaWNhbA==",
+                    "arr_time": "TXVzaWNhbA==",
+                    "arr_city_nam": "TXVzaWNhbA==",
+                    "code_share_iatas": "TXVzaWNhbA=="
+
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "IATA": "LGW",
+      "FlightDtls": [ {} ]
+    }
+  ]
+}

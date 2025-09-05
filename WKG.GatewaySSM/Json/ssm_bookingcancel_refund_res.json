@@ -1,0 +1,21 @@
+{  
+  "OthSrvRqstNo": "S724134",
+  "OthSrlNo": "1",
+  "TicketDtls": [
+    {
+      "DiffCode": "adult",
+      "CnclChrgAmt": "25.00",
+      "CnclUntil": "10-Apr-2024 02.00",
+      "CnclPeriod": "1 Day"
+    },
+    {
+      "DiffCode": "child",
+      "CnclChrgAmt": "10.00",
+      "CnclUntil": "10-Apr-2024 02.00",
+      "CnclPeriod": "1 Day"
+    }
+
+  ],
+  "TotalCnclChrg": "35.00",
+  "Errors": null
+}

@@ -1,0 +1,30 @@
+{
+
+  "SaleRef": "4272626",
+  "CartDtls": [
+    {
+      "service": "",
+      "pick_up_addr": "Test",
+      "drop_addr": "Test",
+      "pick_up_dt": "test@gmail.com",
+      "pick_up_tm": "",
+      "sale_Amount": "",
+      "bkng_fee": "",
+      "sale_total": "",
+      "AncItem": "",
+      "AmountandBkngFee": "",
+      "OthReqNum": "",
+      "OthSrlNum": "",
+      "jobno": "",
+      "Pickup_date": "",
+      "no_of_passngr": "",
+      "luggage": "",
+      "handluggage": "",
+      "cncl_rfnd_tm": "",
+      "crncy_cd": "EUR",
+      "pin_bkng": true,
+      "pin_no": "853749"
+    }
+  ]
+
+}

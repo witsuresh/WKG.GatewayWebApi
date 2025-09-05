@@ -1,0 +1,16 @@
+{
+  "DiscountDtls": [
+    {
+      "Message": "",
+      "Status": "S",
+      "ProductIndex": "1",
+      "ProductCd": "1c6566cf-adb8-49f3-b2ad-6213da747d51",
+      "DiscountCd": "ssmdb",
+      "DiscountDesc": "ssmdb",
+      "DiscountValue": "5.00",
+      "DiscountType": "P",
+      "TotalDiscount": "1.05"
+    }
+  ],
+  "Errors": []
+}

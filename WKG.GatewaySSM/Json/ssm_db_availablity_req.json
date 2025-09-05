@@ -1,0 +1,14 @@
+﻿{
+  "Poscd": "SSM",
+  "SSMId": "SSMDB",
+  "DepStncd": "GBBHXCSA",
+  "DepType": "bus_station",
+  "DepDttm": "18-Mar-2025 17:15",
+  "ArrStncd": "GBQQXSPA",
+  "ArrType": "bus_station",
+  "RtnDttm": "",
+  "Pax": 1,
+  "WlkngTmMin": "10",
+  "LangCd": "en-GB",
+  "CrncyCd": "GBP"
+}

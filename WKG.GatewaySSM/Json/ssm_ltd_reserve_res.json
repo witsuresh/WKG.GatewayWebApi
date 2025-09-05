@@ -1,0 +1,62 @@
+{
+  "Result": {
+    "ProductId": "384",
+    "BasketId": "384",
+    "BasketItem": [
+      {
+        "BasketItemId": "",
+        "AreaName": "Stall",
+        "TicketItem": [
+          {
+            "TicketId": "629542193",
+            "TicketName1": "L",
+            "TicketName2": "46",
+            "SellingPrice": "38.75",
+            "FaceValue": "",
+            "RestrictedView": true,
+            "RestrictedDesc": "Restricted view"
+          },
+          {
+            "TicketId": "629542194",
+            "TicketName1": "L",
+            "TicketName2": "47",
+            "SellingPrice": "38.75",
+            "FaceValue": "",
+            "RestrictedView": true,
+            "RestrictedDesc": "Restricted view"
+          }
+
+        ],
+        "PriceSubTotal": ""
+      },
+      {
+        "BasketItemId": "",
+        "AreaName": "Dress circle",
+        "TicketItem": [
+          {
+            "TicketId": "629542193",
+            "TicketName1": "L",
+            "TicketName2": "46",
+            "SellingPrice": "38.75",
+            "FaceValue": "",
+            "RestrictedView": true,
+            "RestrictedDesc": "Restricted view"
+          },
+          {
+            "TicketId": "629542194",
+            "TicketName1": "L",
+            "TicketName2": "47",
+            "SellingPrice": "38.75",
+            "FaceValue": "",
+            "RestrictedView": true,
+            "RestrictedDesc": "Restricted view"
+          }
+
+        ],
+        "PriceSubTotal": ""
+      }
+
+    ],
+    "TotalPrice": ""
+  }
+}

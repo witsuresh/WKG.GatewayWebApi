@@ -1,0 +1,30 @@
+{
+  "CartDtls": {
+    "SaleRef": "4272626",
+    "Item": [
+      {
+        "SuppMapId": "UB",
+        "WkgId": "4603",
+        "ProductId": "64",
+        "JourneyTyp": "U",
+        "OthSrvRqstNo": "S724134",
+        "OthSrlNo": "1",
+        "TicketNo": "0cebd8f6-c109-476b-b4e2-1f7beb5d4a70",
+        "PickupTime": "15-Mar-2024 15:45",
+        "Errors": null
+      },
+      {
+        "SuppMapId": "MJ",
+        "WkgId": "3475",
+        "ProductId": "64",
+        "JourneyTyp": "RI",
+        "OthSrvRqstNo": "S724135",
+        "OthSrlNo": "1",
+        "TicketNo": "532490",
+        "PickupTime": null,
+        "Errors": null
+      }
+    ],
+    "Errors": null
+  }
+}

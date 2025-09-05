@@ -1,0 +1,17 @@
+{
+  "Rfnds": [
+    {
+      "OthSrvRqstNo": "S7A3153132",
+      "OthSrlNo": "1",
+      "CnclChrgs": "2.12",
+      "MontryRfnds": "48.56"
+    },
+    {
+      "OthSrvRqstNo": "S7A3153133",
+      "OthSrlNo": "1",
+      "CnclChrgs": "2.12",
+      "MontryRfnds": "48.56"
+    }
+  ],
+  "Error": ""
+}

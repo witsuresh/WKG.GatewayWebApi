@@ -1,0 +1,14 @@
+{
+  "Poscd": "SSM",
+  "SSMId":"SSMDB",
+  "WkgRefs": [
+    {
+      "OthSrvRqstNo": "S7A3153132",
+      "OthSrlNo": "1"
+    },
+    {
+      "OthSrvRqstNo": "S7A3153133",
+      "OthSrlNo": "1"
+    }
+  ]
+}
